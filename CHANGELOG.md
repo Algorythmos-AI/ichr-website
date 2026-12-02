@@ -7,6 +7,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Locations: the Regional Presence introduction no longer mentions regional offices, which were
+  removed in 1.0.48. It now reads "headquarters and field missions" (EN/AR/FR).
+
 ## [1.0.48] — 2026-12-03
 
 ### Changed

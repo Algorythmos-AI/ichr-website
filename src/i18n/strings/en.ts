@@ -254,7 +254,7 @@ export const en = {
       'Coordinating humanitarian efforts and legal advocacy through our network of offices and field missions worldwide.',
     headOffices: 'Head Offices',
     regionalTitle: 'Regional Presence',
-    regionalIntro: 'Explore our field missions and regional offices across multiple continents.',
+    regionalIntro: 'Explore our headquarters and field missions across multiple continents.',
     stats: {
       offices: 'Offices',
       countries: 'Countries',
