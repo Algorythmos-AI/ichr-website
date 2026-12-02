@@ -259,8 +259,7 @@ export const fr: Dict = {
       'Coordination des efforts humanitaires et du plaidoyer juridique à travers notre réseau de bureaux et de missions de terrain dans le monde entier.',
     headOffices: 'Sièges',
     regionalTitle: 'Présence régionale',
-    regionalIntro:
-      'Découvrez nos missions de terrain et nos bureaux régionaux répartis sur plusieurs continents.',
+    regionalIntro: 'Découvrez nos sièges et nos missions de terrain, répartis sur plusieurs continents.',
     stats: {
       offices: 'Bureaux',
       countries: 'Pays',
