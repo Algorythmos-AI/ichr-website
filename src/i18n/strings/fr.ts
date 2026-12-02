@@ -360,32 +360,16 @@ export const fr: Dict = {
     },
     regions: {
       Headquarters: 'Sièges',
-      'Eastern Europe': "Europe de l'Est",
-      'Latin America': 'Amérique latine',
       'East Africa': "Afrique de l'Est",
       'Middle East': 'Moyen-Orient',
       'South Asia': 'Asie du Sud',
     },
     offices: {
       '1': {
-        title: 'Genève (siège international)',
-        description:
-          'Notre pôle central pour le plaidoyer juridique international, la coordination des politiques et la liaison avec les Nations unies.',
+        title: 'Genève',
       },
       '7': {
-        title: 'Paris (siège administratif)',
-        description:
-          'Centre de coordination des opérations européennes, de la collecte de fonds et des partenariats stratégiques.',
-      },
-      '3': {
-        title: 'Kiev, Ukraine',
-        description:
-          "Distribution de fournitures médicales aux hôpitaux de première ligne et aide à l'hébergement hivernal.",
-      },
-      '5': {
-        title: 'Bogota, Colombie',
-        description:
-          'Soutien juridique aux droits fonciers des peuples autochtones et programmes de protection des responsables communautaires.',
+        title: 'Paris',
       },
       '2': {
         title: 'Djouba, Soudan du Sud',

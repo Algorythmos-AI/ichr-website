@@ -10,7 +10,7 @@ const MAP_UI: Record<Locale, WorldMapLabels['ui']> = {
     index: 'Office and mission index',
     viewOnMap: 'View {title} on map',
     showing: 'Showing {title}, {category}',
-    legendAria: 'Map legend: gold pin Headquarters, navy pin Regional Office, navy ring Field Mission',
+    legendAria: 'Map legend: gold pin Headquarters, navy ring Field Mission',
     railAria: 'Tap a location to view it on the map',
     twoFingers: 'Use two fingers to move the map',
     close: 'Close details',
@@ -19,8 +19,7 @@ const MAP_UI: Record<Locale, WorldMapLabels['ui']> = {
     index: 'فهرس المكاتب والبعثات',
     viewOnMap: 'عرض {title} على الخريطة',
     showing: 'عرض {title}، {category}',
-    legendAria:
-      'مفتاح الخريطة: دبوس ذهبي للمقر الرئيسي، ودبوس كحلي للمكتب الإقليمي، وحلقة كحلية للبعثة الميدانية',
+    legendAria: 'مفتاح الخريطة: دبوس ذهبي للمقر الرئيسي، وحلقة كحلية للبعثة الميدانية',
     railAria: 'اضغط على موقع لعرضه على الخريطة',
     twoFingers: 'استخدم إصبعين لتحريك الخريطة',
     close: 'إغلاق التفاصيل',
@@ -30,7 +29,7 @@ const MAP_UI: Record<Locale, WorldMapLabels['ui']> = {
     viewOnMap: 'Voir {title} sur la carte',
     showing: 'Affichage de {title}, {category}',
     legendAria:
-      'Légende de la carte : épingle dorée pour le siège, épingle bleu marine pour le bureau régional, anneau bleu marine pour la mission de terrain',
+      'Légende de la carte : épingle dorée pour le siège, anneau bleu marine pour la mission de terrain',
     railAria: 'Appuyez sur un lieu pour le voir sur la carte',
     twoFingers: 'Utilisez deux doigts pour déplacer la carte',
     close: 'Fermer les détails',
@@ -40,7 +39,7 @@ const MAP_UI: Record<Locale, WorldMapLabels['ui']> = {
 export function worldMapLabels(lang: Locale): WorldMapLabels {
   const t = useTranslations(lang);
   const ld = t.locationsData;
-  const offices = ld.offices as Record<string, { title: string; description: string }>;
+  const offices = ld.offices as Record<string, { title: string; description?: string }>;
   return {
     kind: {
       hq: ld.regions['Headquarters'],
@@ -51,7 +50,7 @@ export function worldMapLabels(lang: Locale): WorldMapLabels {
     region: ld.regions,
     title: Object.fromEntries(locations.map((l) => [String(l.id), offices[String(l.id)]?.title ?? l.title])),
     description: Object.fromEntries(
-      locations.map((l) => [String(l.id), offices[String(l.id)]?.description ?? l.description]),
+      locations.map((l) => [String(l.id), offices[String(l.id)]?.description ?? l.description ?? '']),
     ),
     ui: MAP_UI[lang] ?? MAP_UI.en,
   };

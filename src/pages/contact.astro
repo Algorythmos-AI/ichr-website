@@ -1,6 +1,12 @@
 ---
 import ContactPage from '@/components/pages/ContactPage.astro';
-export const prerender = true;
+import NotFoundPage from '@/components/pages/NotFoundPage.astro';
+import { CONTACT_PAGE_ENABLED } from '@/lib/features';
+
+// On demand, not prerendered, so the 404 below is a real status while the page is hidden
+// (see src/lib/features.ts). A prerendered page would freeze the status at build time.
+export const prerender = false;
+if (!CONTACT_PAGE_ENABLED) Astro.response.status = 404;
 ---
 
-<ContactPage lang="en" />
+{CONTACT_PAGE_ENABLED ? <ContactPage lang="en" /> : <NotFoundPage lang="en" />}

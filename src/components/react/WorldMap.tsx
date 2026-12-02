@@ -54,12 +54,12 @@ const DEFAULT_LABELS: WorldMapLabels = {
   category: Object.fromEntries(locations.map((l) => [l.category, l.category])),
   region: Object.fromEntries(REGION_ORDER.map((r) => [r, r])),
   title: Object.fromEntries(locations.map((l) => [String(l.id), l.title])),
-  description: Object.fromEntries(locations.map((l) => [String(l.id), l.description])),
+  description: Object.fromEntries(locations.map((l) => [String(l.id), l.description ?? ''])),
   ui: {
     index: 'Office and mission index',
     viewOnMap: 'View {title} on map',
     showing: 'Showing {title}, {category}',
-    legendAria: 'Map legend: gold pin Headquarters, navy pin Regional Office, navy ring Field Mission',
+    legendAria: 'Map legend: gold pin Headquarters, navy ring Field Mission',
     railAria: 'Tap a location to view it on the map',
     twoFingers: 'Use two fingers to move the map',
     close: 'Close details',
@@ -121,7 +121,7 @@ function detailHtml(loc: Location, variant: 'popup' | 'sheet', labels: WorldMapL
     : 'bg-[#1a4a68]/10 text-[#1a4a68] border-[#1a4a68]/20';
   const title = labels.title[String(loc.id)] ?? loc.title;
   const category = labels.category[loc.category] ?? loc.category;
-  const description = labels.description[String(loc.id)] ?? loc.description;
+  const description = labels.description[String(loc.id)] ?? loc.description ?? '';
   const rows: string[] = [];
   if (loc.address)
     rows.push(
@@ -144,11 +144,16 @@ function detailHtml(loc: Location, variant: 'popup' | 'sheet', labels: WorldMapL
     <div class="p-4">
       <span class="inline-flex mb-2.5 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide border ${pill}">${esc(category)}</span>
       <h3 class="font-bold text-[#1a4a68] text-base leading-snug mb-1.5">${esc(title)}</h3>
-      <p class="text-slate-600 text-sm leading-relaxed">${esc(description)}</p>
+      ${description ? `<p class="text-slate-600 text-sm leading-relaxed">${esc(description)}</p>` : ''}
       ${contact}
     </div>
   </div>`;
 }
+
+/** Legend entries: only the kinds that have at least one location. */
+const LEGEND_KINDS = (['hq', 'regional', 'field'] as LocationKind[]).filter((k) =>
+  locations.some((l) => l.kind === k),
+);
 
 /* ---- small JSX swatch for the index/rail/legend (mirrors the map pins) ---- */
 const Swatch: React.FC<{ kind: LocationKind; size?: number }> = ({ kind, size }) => (
@@ -569,7 +574,7 @@ export const WorldMap: React.FC<{ labels?: WorldMapLabels }> = ({ labels = DEFAU
       <div className="min-w-0">
         {/* mobile legend (above the map so it never covers pins) */}
         <div className="lg:hidden flex flex-wrap items-center gap-x-4 gap-y-1.5 mb-2.5 px-0.5">
-          {(['hq', 'regional', 'field'] as LocationKind[]).map((k) => (
+          {LEGEND_KINDS.map((k) => (
             <span key={k} className="inline-flex items-center gap-1.5 text-xs text-slate-600">
               <Swatch kind={k} size={18} />
               {labels.kind[k]}
@@ -590,7 +595,7 @@ export const WorldMap: React.FC<{ labels?: WorldMapLabels }> = ({ labels = DEFAU
             aria-label={labels.ui.legendAria}
           >
             <div className="flex flex-col gap-1.5">
-              {(['hq', 'regional', 'field'] as LocationKind[]).map((k) => (
+              {LEGEND_KINDS.map((k) => (
                 <span key={k} className="inline-flex items-center gap-2 text-xs text-slate-600">
                   <Swatch kind={k} size={18} />
                   {labels.kind[k]}
