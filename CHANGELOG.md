@@ -16,6 +16,12 @@ All notable changes to this project are documented here. The format follows
   and sitemap leave it out. One switch, `CONTACT_PAGE_ENABLED` in `src/lib/features.ts`, brings
   it back.
 
+### Security
+
+- Dependency advisories published on 2 December cleared: cross-spawn 7.1.2, minimatch 11.0.10
+  (overrides), and tar 8.1.0 for `@mapbox/node-pre-gyp` (build-time only, via `@vercel/nft`). The
+  picomatch allowlist entry is removed, as a fixed version is now in the lockfile.
+
 ## [1.0.47] — 2026-11-19
 
 ### Added
