@@ -104,3 +104,15 @@ test('the 404 pages stay on-demand — prerendering them would freeze the status
     );
   }
 });
+
+test('the contact routes honour the CONTACT_PAGE_ENABLED switch with a real 404', () => {
+  // While the page is hidden (src/lib/features.ts) the routes must serve 404, which needs them
+  // on demand: a prerendered route would freeze a 200 at build time.
+  for (const p of ['contact.astro', join('ar', 'contact.astro'), join('fr', 'contact.astro')]) {
+    const src = readFileSync(join(SRC, 'pages', p), 'utf8');
+    assert.match(src, /CONTACT_PAGE_ENABLED/, `${p} should read the CONTACT_PAGE_ENABLED switch`);
+    assert.match(src, /Astro\.response\.status = 404/, `${p} should set a 404 status while hidden`);
+    assert.match(src, /NotFoundPage/, `${p} should render the localized not-found body while hidden`);
+    assert.doesNotMatch(src, /export const prerender\s*=\s*true/, `${p} must not be prerendered`);
+  }
+});
