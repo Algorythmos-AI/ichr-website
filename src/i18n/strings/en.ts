@@ -354,31 +354,16 @@ export const en = {
     },
     regions: {
       Headquarters: 'Headquarters',
-      'Eastern Europe': 'Eastern Europe',
-      'Latin America': 'Latin America',
       'East Africa': 'East Africa',
       'Middle East': 'Middle East',
       'South Asia': 'South Asia',
     },
     offices: {
       '1': {
-        title: 'Geneva (International HQ)',
-        description:
-          'Our central hub for international legal advocacy, policy coordination, and UN liaison efforts.',
+        title: 'Geneva',
       },
       '7': {
-        title: 'Paris (Administrative HQ)',
-        description: 'Coordination center for European operations, fundraising, and strategic partnerships.',
-      },
-      '3': {
-        title: 'Kyiv, Ukraine',
-        description:
-          'Distributing medical supplies to frontline hospitals and providing winter shelter support.',
-      },
-      '5': {
-        title: 'Bogotá, Colombia',
-        description:
-          'Legal support for indigenous land rights and protection programs for community leaders.',
+        title: 'Paris',
       },
       '2': {
         title: 'Juba, South Sudan',

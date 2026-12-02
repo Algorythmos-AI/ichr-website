@@ -9,7 +9,8 @@ export interface Location {
   id: number;
   title: string;
   coords: [number, number];
-  description: string;
+  /** Headquarters carry no description: their cards show the city name only. */
+  description?: string;
   link: string;
   category: LocationCategory;
   /** Drives pin styling, legend, and stats. 'hq' covers both HQ categories. */
@@ -30,62 +31,25 @@ export interface Location {
 export const locations: Location[] = [
   {
     id: 1,
-    title: 'Geneva (International HQ)',
+    title: 'Geneva',
     coords: [46.2044, 6.1432],
-    description:
-      'Our central hub for international legal advocacy, policy coordination, and UN liaison efforts.',
     link: '#',
     category: 'International Headquarters',
     kind: 'hq',
     country: 'Switzerland',
     continent: 'Europe',
     region: 'Headquarters',
-    address: '123 Humanitarian Avenue, Geneva, Switzerland 1202',
-    email: 'info@ichr-international.org',
   },
   {
     id: 7,
-    title: 'Paris (Administrative HQ)',
+    title: 'Paris',
     coords: [48.8566, 2.3522],
-    description: 'Coordination center for European operations, fundraising, and strategic partnerships.',
     link: '#',
     category: 'Administrative Headquarters',
     kind: 'hq',
     country: 'France',
     continent: 'Europe',
     region: 'Headquarters',
-    address: '25 Rue de la Paix, 75002 Paris, France',
-    email: 'info@ichr-international.org',
-  },
-  {
-    id: 3,
-    title: 'Kyiv, Ukraine',
-    coords: [50.4501, 30.5234],
-    description: 'Distributing medical supplies to frontline hospitals and providing winter shelter support.',
-    link: '#',
-    category: 'Regional Office',
-    kind: 'regional',
-    country: 'Ukraine',
-    continent: 'Europe',
-    region: 'Eastern Europe',
-    address: 'Khreshchatyk St, 15, Kyiv, 02000',
-    email: 'ukraine.response@ichr.org',
-    phone: '+380 44 123 4567',
-  },
-  {
-    id: 5,
-    title: 'Bogotá, Colombia',
-    coords: [4.711, -74.0721],
-    description: 'Legal support for indigenous land rights and protection programs for community leaders.',
-    link: '#',
-    category: 'Regional Office',
-    kind: 'regional',
-    country: 'Colombia',
-    continent: 'South America',
-    region: 'Latin America',
-    address: 'Cra. 7 #32-16, Bogotá, Colombia',
-    email: 'colombia.legal@ichr.org',
-    phone: '+57 1 234 5678',
   },
   {
     id: 2,

@@ -15,6 +15,9 @@ All notable changes to this project are documented here. The format follows
   /fr/contact return 404, and the header, footer, Locations call-to-action (now an email link)
   and sitemap leave it out. One switch, `CONTACT_PAGE_ENABLED` in `src/lib/features.ts`, brings
   it back.
+- Locations page, at the client's request: the Geneva and Paris head offices show the city name
+  only (no description, placeholder address or email), and the Kyiv and Bogotá regional offices
+  are removed. The stats band and map legend leave out a category with no offices.
 
 ### Security
 
