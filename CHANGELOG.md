@@ -7,6 +7,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.48] — 2026-12-03
+
+### Changed
+
+- The contact page is hidden temporarily, at the client's request: /contact, /ar/contact and
+  /fr/contact return 404, and the header, footer, Locations call-to-action (now an email link)
+  and sitemap leave it out. One switch, `CONTACT_PAGE_ENABLED` in `src/lib/features.ts`, brings
+  it back.
+
 ## [1.0.47] — 2026-11-19
 
 ### Added

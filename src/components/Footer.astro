@@ -1,6 +1,7 @@
 ---
 import SocialLinks from '@/components/SocialLinks.astro';
 import { useTranslations, localizeHref, type Locale } from '@/i18n';
+import { visibleLinks } from '@/lib/features';
 
 interface Props {
   lang: Locale;
@@ -10,13 +11,13 @@ const t = useTranslations(lang);
 const year = new Date().getFullYear();
 const L = (href: string) => localizeHref(href, lang);
 
-const links = [
+const links = visibleLinks([
   { label: t.nav.about, href: '/about' },
   { label: t.nav.locations, href: '/locations' },
   { label: t.nav.news, href: '/news' },
   { label: t.nav.media, href: '/media' },
   { label: t.nav.contact, href: '/contact' },
-];
+]);
 ---
 
 <footer class="bg-slate-900 text-slate-300">

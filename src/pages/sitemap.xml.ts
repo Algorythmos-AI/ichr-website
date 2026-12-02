@@ -2,13 +2,23 @@ import type { APIRoute } from 'astro';
 import { prisma } from '@/server/db';
 import { LOCALES, localizedPath, type Locale } from '@/i18n';
 import { PUBLISHED_VIDEOS } from '@/data/videos';
+import { CONTACT_PAGE_ENABLED } from '@/lib/features';
 
 // SSR sitemap: covers the prerendered marketing pages (×3 locales) AND the
 // SSR-only published news articles (which @astrojs/sitemap can't enumerate),
 // each with hreflang alternates limited to the locales that actually exist.
 export const prerender = false;
 
-const STATIC_PATHS = ['/', '/about', '/locations', '/news', '/media', '/contact', '/donate', '/volunteer'];
+const STATIC_PATHS = [
+  '/',
+  '/about',
+  '/locations',
+  '/news',
+  '/media',
+  '/contact',
+  '/donate',
+  '/volunteer',
+].filter((p) => p !== '/contact' || CONTACT_PAGE_ENABLED);
 
 function xmlEscape(s: string): string {
   return s.replace(
