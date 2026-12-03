@@ -7,6 +7,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.51] — 2026-12-03
+
+### Changed
+
+- The contact page is live again, at the client's request: /contact, /ar/contact and /fr/contact
+  return 200, and the header, footer, Locations call-to-action and sitemap link to it again. Its
+  head offices follow the Locations page: Geneva and Paris by city name only, with no country or
+  role line.
+
 ## [1.0.50] — 2026-12-03
 
 ### Changed
