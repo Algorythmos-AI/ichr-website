@@ -9,7 +9,7 @@ export interface Location {
   id: number;
   title: string;
   coords: [number, number];
-  /** Headquarters carry no description: their cards show the city name only. */
+  /** No office carries a description at present: each is shown by city and country only. */
   description?: string;
   link: string;
   category: LocationCategory;
@@ -26,8 +26,9 @@ export interface Location {
 }
 
 // NOTE: `id` is the stable sync key across the map ↔ list and is intentionally
-// NON-sequential — never use the array index in its place. Addresses / emails /
-// phones are seed placeholders; UI suppresses `link` until it is a real URL.
+// NON-sequential — never use the array index in its place. No street addresses, emails
+// or phones are published, at the client's request: city and country only. The UI
+// suppresses `link` until it is a real URL.
 export const locations: Location[] = [
   {
     id: 1,
@@ -55,48 +56,34 @@ export const locations: Location[] = [
     id: 2,
     title: 'Juba, South Sudan',
     coords: [4.8594, 31.5713],
-    description:
-      'Operating three emergency education centers and providing food security for 15,000+ displaced persons.',
     link: '#',
     category: 'Field Mission',
     kind: 'field',
     country: 'South Sudan',
     continent: 'Africa',
     region: 'East Africa',
-    address: 'Plot 44, Block 3K, Tongping, Juba',
-    email: 'juba.mission@ichr.org',
-    phone: '+211 91 234 5678',
   },
   {
     id: 4,
     title: "Sana'a, Yemen",
     coords: [15.3694, 44.191],
-    description:
-      'Clean water initiatives and mobile health clinics addressing the cholera crisis in remote regions.',
     link: '#',
     category: 'Field Mission',
     kind: 'field',
     country: 'Yemen',
     continent: 'Asia',
     region: 'Middle East',
-    address: "Hadda Street, Sana'a, Yemen",
-    email: 'yemen.aid@ichr.org',
-    phone: '+967 1 234 567',
   },
   {
     id: 6,
     title: "Cox's Bazar, Bangladesh",
     coords: [21.4272, 92.0058],
-    description: 'Psychosocial support and sanitation infrastructure for refugee camps.',
     link: '#',
     category: 'Field Mission',
     kind: 'field',
     country: 'Bangladesh',
     continent: 'Asia',
     region: 'South Asia',
-    address: "Marine Drive Road, Cox's Bazar",
-    email: 'bangladesh.mission@ichr.org',
-    phone: '+880 341 23456',
   },
 ];
 

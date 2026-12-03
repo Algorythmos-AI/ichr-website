@@ -372,17 +372,12 @@ export const fr: Dict = {
       },
       '2': {
         title: 'Djouba, Soudan du Sud',
-        description:
-          "Gestion de trois centres éducatifs d'urgence et sécurité alimentaire pour plus de 15 000 personnes déplacées.",
       },
       '4': {
         title: 'Sanaa, Yémen',
-        description:
-          "Initiatives d'accès à l'eau potable et cliniques mobiles de santé face à la crise du choléra dans les régions reculées.",
       },
       '6': {
         title: "Cox's Bazar, Bangladesh",
-        description: "Soutien psychosocial et infrastructures d'assainissement pour les camps de réfugiés.",
       },
     },
   },
