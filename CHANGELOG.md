@@ -7,13 +7,24 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.51] — 2026-12-03
+
+### Changed
+
+- The contact page is live again, at the client's request: /contact, /ar/contact and /fr/contact
+  return 200, and the header, footer, Locations call-to-action and sitemap link to it again. Its
+  head offices follow the Locations page: Geneva and Paris by city name only, with no country or
+  role line.
+- The footer and the About page show the head offices the same way: Geneva and Paris by city
+  name only, without a country, role line or description.
+
 ## [1.0.50] — 2026-12-03
 
 ### Changed
 
 - Locations, at the client's request: the Juba, Sana'a and Cox's Bazar field missions no longer show a
-  street address, email, phone number or description (all placeholders). Every office is now
-  identified by city and country only.
+  street address, email, phone number or description (all placeholders). The
+  headquarters are shown by city (Geneva, Paris), the field missions by city and country.
 
 ## [1.0.49] — 2026-12-03
 

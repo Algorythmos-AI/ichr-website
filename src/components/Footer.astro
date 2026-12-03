@@ -44,12 +44,9 @@ const links = visibleLinks([
         <h4 class="text-sm font-semibold text-white uppercase tracking-wider mb-6">{t.footer.headOffices}</h4>
         <div class="space-y-5 text-sm">
           {t.contact.offices.map((o) => (
-            <div class="flex gap-3">
-              <svg class="w-4 h-4 text-slate-500 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
-              <div>
-                <div class="text-white font-medium mb-1">{o.city}</div>
-                <div class="text-slate-400">{o.role}</div>
-              </div>
+            <div class="flex items-center gap-3">
+              <svg class="w-4 h-4 text-slate-500 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+              <div class="text-white font-medium">{o.city}</div>
             </div>
           ))}
         </div>
