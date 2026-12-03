@@ -150,14 +150,10 @@ export const en = {
     presenceTitle: 'Global Presence',
     offices: [
       {
-        city: 'Geneva, Switzerland',
-        role: 'International Headquarters',
-        text: 'Positioned to engage directly with UN mechanisms, international agencies, and diplomatic missions.',
+        city: 'Geneva',
       },
       {
-        city: 'Paris, France',
-        role: 'Administrative Office',
-        text: 'Coordinating European operations, strategic partnerships, and administrative oversight.',
+        city: 'Paris',
       },
     ],
     principlesTitle: 'Guiding Principles',

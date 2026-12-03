@@ -15,6 +15,8 @@ All notable changes to this project are documented here. The format follows
   return 200, and the header, footer, Locations call-to-action and sitemap link to it again. Its
   head offices follow the Locations page: Geneva and Paris by city name only, with no country or
   role line.
+- The footer and the About page show the head offices the same way: Geneva and Paris by city
+  name only, without a country, role line or description.
 
 ## [1.0.50] — 2026-12-03
 

@@ -149,14 +149,10 @@ export const fr: Dict = {
     presenceTitle: 'Présence mondiale',
     offices: [
       {
-        city: 'Genève, Suisse',
-        role: 'Siège international',
-        text: 'Idéalement placé pour dialoguer directement avec les mécanismes des Nations unies, les agences internationales et les missions diplomatiques.',
+        city: 'Genève',
       },
       {
-        city: 'Paris, France',
-        role: 'Bureau administratif',
-        text: 'Coordination des opérations européennes, des partenariats stratégiques et de la supervision administrative.',
+        city: 'Paris',
       },
     ],
     principlesTitle: 'Principes directeurs',
