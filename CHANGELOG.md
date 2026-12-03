@@ -12,8 +12,8 @@ All notable changes to this project are documented here. The format follows
 ### Changed
 
 - Locations, at the client's request: the Juba, Sana'a and Cox's Bazar field missions no longer show a
-  street address, email or phone number (these were placeholders). Every office is identified
-  by city and country only.
+  street address, email, phone number or description (all placeholders). Every office is now
+  identified by city and country only.
 
 ## [1.0.49] — 2026-12-03
 

@@ -9,7 +9,7 @@ export interface Location {
   id: number;
   title: string;
   coords: [number, number];
-  /** Headquarters carry no description: their cards show the city name only. */
+  /** No office carries a description at present: each is shown by city and country only. */
   description?: string;
   link: string;
   category: LocationCategory;
@@ -56,8 +56,6 @@ export const locations: Location[] = [
     id: 2,
     title: 'Juba, South Sudan',
     coords: [4.8594, 31.5713],
-    description:
-      'Operating three emergency education centers and providing food security for 15,000+ displaced persons.',
     link: '#',
     category: 'Field Mission',
     kind: 'field',
@@ -69,8 +67,6 @@ export const locations: Location[] = [
     id: 4,
     title: "Sana'a, Yemen",
     coords: [15.3694, 44.191],
-    description:
-      'Clean water initiatives and mobile health clinics addressing the cholera crisis in remote regions.',
     link: '#',
     category: 'Field Mission',
     kind: 'field',
@@ -82,7 +78,6 @@ export const locations: Location[] = [
     id: 6,
     title: "Cox's Bazar, Bangladesh",
     coords: [21.4272, 92.0058],
-    description: 'Psychosocial support and sanitation infrastructure for refugee camps.',
     link: '#',
     category: 'Field Mission',
     kind: 'field',
