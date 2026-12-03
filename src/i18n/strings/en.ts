@@ -175,10 +175,7 @@ export const en = {
     subtitle:
       'For media inquiries, partnerships, or emergency assistance, please reach out through the channels below.',
     headOffices: 'Head Offices',
-    offices: [
-      { city: 'Geneva, Switzerland', role: 'International Headquarters' },
-      { city: 'Paris, France', role: 'Administrative Office' },
-    ],
+    offices: [{ city: 'Geneva' }, { city: 'Paris' }],
     channelsTitle: 'Contact Channels',
     general: 'General / Emergency',
     email: 'Email',

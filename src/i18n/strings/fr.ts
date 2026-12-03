@@ -174,10 +174,7 @@ export const fr: Dict = {
     subtitle:
       "Pour toute demande des médias, partenariat ou assistance d'urgence, contactez-nous par les canaux ci-dessous.",
     headOffices: 'Sièges',
-    offices: [
-      { city: 'Genève, Suisse', role: 'Siège international' },
-      { city: 'Paris, France', role: 'Bureau administratif' },
-    ],
+    offices: [{ city: 'Genève' }, { city: 'Paris' }],
     channelsTitle: 'Canaux de contact',
     general: 'Général / Urgence',
     email: 'E-mail',
