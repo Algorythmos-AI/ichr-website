@@ -9,7 +9,7 @@ export interface Location {
   id: number;
   title: string;
   coords: [number, number];
-  /** No office carries a description at present: each is shown by city and country only. */
+  /** No office carries a description at present: each is shown by its name only. */
   description?: string;
   link: string;
   category: LocationCategory;
@@ -27,8 +27,9 @@ export interface Location {
 
 // NOTE: `id` is the stable sync key across the map ↔ list and is intentionally
 // NON-sequential — never use the array index in its place. No street addresses, emails
-// or phones are published, at the client's request: city and country only. The UI
-// suppresses `link` until it is a real URL.
+// or phones are published, at the client's request: the headquarters are shown by city
+// (Geneva, Paris), the field missions by city and country. The UI suppresses `link`
+// until it is a real URL.
 export const locations: Location[] = [
   {
     id: 1,
