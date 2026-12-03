@@ -179,7 +179,7 @@ covers.
 | 15 Nov | **Paris** | Statement | `airstrike-civilians-abu-qalb-kordofan-november-2026` | `046e6b2b…` | `NOV/8` + Short `6DrASK2S4C0` | #182 |
 | 17 Nov | **Brussels** | Statement | `condemnation-violations-women-al-saada-al-douma-kordofan-november-2026` | `5cf6f953…` | `NOV/7` + Short `SzgaCAsPSm8` | #177 |
 | 18 Nov | Geneva | **News** | `us-sanctions-lebanese-relief-association-hezbollah-november-2026` | `2362febf…` | US State Dept (X post) | #186 |
-| 18 Nov | Geneva | Statement | `condemnation-drone-strike-idp-shelter-ghubaysh-west-kordofan-november-2026` | `5b53032b…` | `NOV/9` | this PR |
+| 18 Nov | Geneva | Statement | `condemnation-drone-strike-idp-shelter-ghubaysh-west-kordofan-november-2026` | `5b53032b…` | `NOV/9` | #188 |
 | 09 Nov | **Paris** | Statement | `condemnation-drone-attack-al-nuhud-west-kordofan-november-2026` | `d34be752…` | `NOV/4` | this PR |
 
 `statement-sudanese-soldier-russian-forces-ukraine-…` (4 Nov): footage received by the Coalition
