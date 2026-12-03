@@ -173,14 +173,14 @@ covers.
 | 05 Nov | Geneva | Statement | `statement-sudan-gold-financing-war-november-2026` | `4dd8002d…` | Mail Talks video | `6fdca70` |
 | 07 Nov | Geneva | News | `in-the-press-sudan-russia-red-sea-november-2026` | `796eb03b…` | In de Gazette | `a86830d` |
 | 08 Nov | Geneva | Statement | `statement-ahmed-haroun-reappearance-islamic-movement-november-2026` | `b8b3747d…` | `NOV/2` | `5741600` |
-| 10 Nov | Geneva | Statement | `statement-dutch-motion-ban-muslim-brotherhood-sudan-november-2026` | `67dff542…` | X post, `NOV/3` | this PR |
-| 12 Nov | **Dakar** | Press Release | `ichro-srco-89th-session-african-committee-dakar-november-2026` | `ca6b6d01…` | `NOV/5` | this PR |
-| 13 Oct* | **Brussels** | Press Release | `mou-european-parliament-sudan-south-asia-brussels-october-2026` | `a2072e57…` | `NOV/6` | this PR |
+| 10 Nov | Geneva | Statement | `statement-dutch-motion-ban-muslim-brotherhood-sudan-november-2026` | `67dff542…` | X post, `NOV/3` | #157 |
+| 12 Nov | **Dakar** | Press Release | `ichro-srco-89th-session-african-committee-dakar-november-2026` | `ca6b6d01…` | `NOV/5` | #166 |
+| 13 Oct* | **Brussels** | Press Release | `mou-european-parliament-sudan-south-asia-brussels-october-2026` | `a2072e57…` | `NOV/6` | #169 |
 | 15 Nov | **Paris** | Statement | `airstrike-civilians-abu-qalb-kordofan-november-2026` | `046e6b2b…` | `NOV/8` + Short `6DrASK2S4C0` | #182 |
 | 17 Nov | **Brussels** | Statement | `condemnation-violations-women-al-saada-al-douma-kordofan-november-2026` | `5cf6f953…` | `NOV/7` + Short `SzgaCAsPSm8` | #177 |
 | 18 Nov | Geneva | **News** | `us-sanctions-lebanese-relief-association-hezbollah-november-2026` | `2362febf…` | US State Dept (X post) | #186 |
-| 18 Nov | Geneva | Statement | `condemnation-drone-strike-idp-shelter-ghubaysh-west-kordofan-november-2026` | `5b53032b…` | `NOV/9` | this PR |
-| 09 Nov | **Paris** | Statement | `condemnation-drone-attack-al-nuhud-west-kordofan-november-2026` | `d34be752…` | `NOV/4` | this PR |
+| 18 Nov | Geneva | Statement | `condemnation-drone-strike-idp-shelter-ghubaysh-west-kordofan-november-2026` | `5b53032b…` | `NOV/9` | #188 |
+| 09 Nov | **Paris** | Statement | `condemnation-drone-attack-al-nuhud-west-kordofan-november-2026` | `d34be752…` | `NOV/4` | #163 |
 
 `statement-sudanese-soldier-russian-forces-ukraine-…` (4 Nov): footage received by the Coalition
 that appears to show a man identified as a Sudanese Armed Forces soldier (the Hajanah unit, El

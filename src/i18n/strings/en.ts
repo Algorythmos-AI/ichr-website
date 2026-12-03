@@ -367,17 +367,12 @@ export const en = {
       },
       '2': {
         title: 'Juba, South Sudan',
-        description:
-          'Operating three emergency education centers and providing food security for 15,000+ displaced persons.',
       },
       '4': {
         title: "Sana'a, Yemen",
-        description:
-          'Clean water initiatives and mobile health clinics addressing the cholera crisis in remote regions.',
       },
       '6': {
         title: "Cox's Bazar, Bangladesh",
-        description: 'Psychosocial support and sanitation infrastructure for refugee camps.',
       },
     },
   },
