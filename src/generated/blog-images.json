@@ -161,6 +161,33 @@
       1200
     ]
   },
+  "/blog/brussels-conference-sudan-voices-december-2026/cover-ar.jpg": {
+    "w": 1600,
+    "h": 1600,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "/blog/brussels-conference-sudan-voices-december-2026/cover-fr.jpg": {
+    "w": 1600,
+    "h": 1600,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "/blog/brussels-conference-sudan-voices-december-2026/cover.jpg": {
+    "w": 1600,
+    "h": 1600,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
   "/blog/chemical-weapons-accountability-sudan-july-2026/card-1.jpg": {
     "w": 1600,
     "h": 1600,
@@ -1315,6 +1342,24 @@
     "widths": [
       400,
       800
+    ]
+  },
+  "/media/brussels-conference-paulo-casaca/poster.jpg": {
+    "w": 1280,
+    "h": 720,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "/media/brussels-conference-sudanese-participant/poster.jpg": {
+    "w": 1280,
+    "h": 720,
+    "widths": [
+      400,
+      800,
+      1200
     ]
   },
   "/media/hiba-elwassilla-women-families-geneva-2026/poster.jpg": {

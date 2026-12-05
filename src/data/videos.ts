@@ -18,7 +18,12 @@ import type { Locale } from '@/i18n';
 
 /** Playlists double as the filter facet on /media. Labels live in the i18n dicts under
  *  `media.playlists`; videos.test.ts asserts every id has a label in all three. */
-export const PLAYLISTS = ['statements-2026', 'geneva-panel-2026', 'advocacy-2025'] as const;
+export const PLAYLISTS = [
+  'brussels-conference-2026',
+  'statements-2026',
+  'geneva-panel-2026',
+  'advocacy-2025',
+] as const;
 export type PlaylistId = (typeof PLAYLISTS)[number];
 
 export interface VideoCopy {
@@ -83,6 +88,81 @@ export interface Video {
 // responsive variants and manifest entries are all still here and still test-validated, so
 // re-listing a video is exactly one deleted line.
 const VIDEOS: Video[] = [
+  // Two interviews from the Conference on Human Rights in Sudan, Brussels, 4 December 2026,
+  // uploaded 5 December 2026. Both are presented by the News article
+  // brussels-conference-sudan-voices-december-2026 (prisma/seed-news-brussels-conference-voices.mjs),
+  // whose editorial notes hold the attribution rules: every claim is the speaker's. The second
+  // speaker is unnamed; on camera he says "the Islamic Movement" (see the seed for the wording).
+  // Posters: the Coalition's own YouTube thumbnails. Shipped unlisted until the article is live.
+  {
+    slug: 'brussels-conference-paulo-casaca',
+    youtubeId: '-SJvfvyiDjI',
+    uploadDate: '2026-12-05',
+    eventDate: '2026-12-04',
+    durationSeconds: 236,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-paulo-casaca/poster.jpg',
+    relatedPostSlug: 'brussels-conference-sudan-voices-december-2026',
+    published: false,
+    i18n: {
+      en: {
+        title: 'Paulo Casaca: "Act on the Evidence" of Chemical Weapons Use in Sudan',
+        speaker: 'Paulo Casaca · Former Member of the European Parliament',
+        location: 'Brussels',
+        summary:
+          'At the Brussels Conference on Sudan, former MEP Paulo Casaca says there is extensive evidence of chemical weapons use in 2024 that has not been acted upon, and urges the European Parliament to demand that UN sanctions, now limited to Darfur, cover the whole of Sudan.',
+      },
+      ar: {
+        title: 'باولو كاساكا: «تحرّكوا بناءً على الأدلة» على استخدام الأسلحة الكيميائية في السودان',
+        speaker: 'باولو كاساكا · عضو سابق في البرلمان الأوروبي',
+        location: 'بروكسل',
+        summary:
+          'في مؤتمر بروكسل حول السودان، يقول النائب الأوروبي السابق باولو كاساكا إن هناك أدلة وافرة على استخدام أسلحة كيميائية في عام 2024 لم يُتصرّف بناءً عليها، ويدعو البرلمان الأوروبي إلى المطالبة بتوسيع عقوبات الأمم المتحدة، المقتصرة حاليًا على دارفور، لتشمل السودان بأكمله.',
+      },
+      fr: {
+        title: 'Paulo Casaca : « Agir sur les preuves » de l’utilisation d’armes chimiques au Soudan',
+        speaker: 'Paulo Casaca · Ancien député européen',
+        location: 'Bruxelles',
+        summary:
+          "À la Conférence de Bruxelles sur le Soudan, l'ancien député européen Paulo Casaca affirme qu'il existe de nombreuses preuves de l'utilisation d'armes chimiques en 2024, restées sans suite, et exhorte le Parlement européen à exiger que les sanctions de l'ONU, limitées au Darfour, s'étendent à tout le Soudan.",
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-sudanese-participant',
+    youtubeId: '6eKPBTk-y3M',
+    uploadDate: '2026-12-05',
+    eventDate: '2026-12-04',
+    durationSeconds: 164,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-sudanese-participant/poster.jpg',
+    relatedPostSlug: 'brussels-conference-sudan-voices-december-2026',
+    published: false,
+    i18n: {
+      en: {
+        title: 'A Sudanese Voice from Brussels: Hold the Islamic Movement to Account for Sudan’s War',
+        speaker: 'A Sudanese participant · Brussels Conference on Sudan',
+        location: 'Brussels',
+        summary:
+          'A Sudanese participant calls for a serious international stance to stop the war and punish every perpetrator, and says the Islamic Movement, which grew out of Sudan’s Muslim Brotherhood, must answer for crimes he says it committed through the army’s leadership. In Arabic, with English subtitles.',
+      },
+      ar: {
+        title: 'صوت سوداني من بروكسل: يجب محاسبة الحركة الإسلامية على دورها في حرب السودان',
+        speaker: 'مشارك سوداني · مؤتمر بروكسل حول السودان',
+        location: 'بروكسل',
+        summary:
+          'مشارك سوداني يدعو إلى موقف دولي جاد لإيقاف الحرب ومعاقبة كل مرتكبي الجرائم، ويقول إن الحركة الإسلامية، التي خرجت من رحم جماعة الإخوان المسلمين في السودان، يجب أن تُحاسَب على جرائم يقول إنها ارتكبتها عبر قيادات الجيش.',
+      },
+      fr: {
+        title:
+          'Une voix soudanaise à Bruxelles : le Mouvement islamique doit répondre de la guerre au Soudan',
+        speaker: 'Un participant soudanais · Conférence de Bruxelles sur le Soudan',
+        location: 'Bruxelles',
+        summary:
+          "Un participant soudanais appelle à une position internationale sérieuse pour arrêter la guerre et punir tous les responsables, et affirme que le Mouvement islamique, issu des Frères musulmans soudanais, doit répondre des crimes qu'il aurait commis par l'intermédiaire de la direction de l'armée. En arabe, sous-titré en anglais.",
+      },
+    },
+  },
   // The Coalition's statement on the airstrike on civilians in Abu Qalb, Kordofan — Short
   // 6DrASK2S4C0, uploaded 15 November 2026. The statement is the article airstrike-civilians-abu-qalb-kordofan-november-2026
   // (prisma/seed-statement-abu-qalb-airstrike.mjs, PARAS) — change both together. Attribution as

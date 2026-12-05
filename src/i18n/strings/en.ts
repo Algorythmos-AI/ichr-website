@@ -286,6 +286,7 @@ export const en = {
     filterAll: 'All',
     // Keyed by PlaylistId in src/data/videos.ts — videos.test.ts fails if one is missing.
     playlists: {
+      'brussels-conference-2026': 'Brussels Conference 2026',
       'statements-2026': 'Statements 2026',
       'geneva-panel-2026': 'Geneva Panel 2026',
       'advocacy-2025': 'Advocacy 2025',
