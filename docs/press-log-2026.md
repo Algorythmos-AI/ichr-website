@@ -312,6 +312,24 @@ with Ghubaysh marked.
 
 ---
 
+## December 2026
+
+| Date | Dateline | Category | Slug | Key | Src | Commit |
+| ---- | -------- | -------- | ---- | --- | --- | ------ |
+| 04 Dec | **Brussels** | Press Release | `brussels-conference-human-rights-sudan-december-2026` | `3ac1b20e…` | `DEC` | — |
+
+`brussels-conference-human-rights-sudan-…` (4 Dec, **Brussels**): the Conference on Human Rights
+in Sudan, held at the Press Club Brussels Europe. **Verbatim in substance**, light copy-edit only
+(an Arabic comma in the English text, zero-width spaces, the "(NGOs)" sign-off replaced by the
+house sign-off); "reported violations" kept in all three languages. The text has no signed date:
+Brussels, 4 December (the conference day) at the owner's choice. The venue is named in the
+captions only, not in the body; no speaker is named. Photo cards built from the client's photo of
+a speaker at the podium, in natural colour, and a gallery of eight of the nine photographs. The
+ninth, an exhibition poster of an injured child captioned with an attribution the text does not
+make, is not used. The event was not found in outside reporting on 6 December.
+
+---
+
 ## Attached documents
 
 | Article | File | Bytes |

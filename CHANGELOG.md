@@ -7,6 +7,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.52] — 2026-12-06
+
+### Added
+
+- Covers and gallery photographs for the 4 December 2026 press release on the Brussels
+  Conference on Human Rights in Sudan: photo cards in English, Arabic and French, built from
+  the client's photograph of the conference, and eight event photographs. The article is seeded
+  after this release is live.
+
 ## [1.0.51] — 2026-12-03
 
 ### Changed
