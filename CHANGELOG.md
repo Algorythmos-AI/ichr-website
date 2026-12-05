@@ -7,6 +7,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.54] — 2026-12-06
+
+### Changed
+
+- The two Brussels Conference interviews (Paulo Casaca and a Sudanese participant) are listed on
+  `/media`, now that the News article presenting them is live.
+
 ## [1.0.53] — 2026-12-06
 
 ### Added
