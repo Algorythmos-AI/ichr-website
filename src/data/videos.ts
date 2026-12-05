@@ -93,7 +93,7 @@ const VIDEOS: Video[] = [
   // brussels-conference-sudan-voices-december-2026 (prisma/seed-news-brussels-conference-voices.mjs),
   // whose editorial notes hold the attribution rules: every claim is the speaker's. The second
   // speaker is unnamed; on camera he says "the Islamic Movement" (see the seed for the wording).
-  // Posters: the Coalition's own YouTube thumbnails. Shipped unlisted until the article is live.
+  // Posters: the Coalition's own YouTube thumbnails. Shipped unlisted in 1.0.53; listed in 1.0.54 once the article was live.
   {
     slug: 'brussels-conference-paulo-casaca',
     youtubeId: '-SJvfvyiDjI',
@@ -103,7 +103,6 @@ const VIDEOS: Video[] = [
     playlist: 'brussels-conference-2026',
     poster: '/media/brussels-conference-paulo-casaca/poster.jpg',
     relatedPostSlug: 'brussels-conference-sudan-voices-december-2026',
-    published: false,
     i18n: {
       en: {
         title: 'Paulo Casaca: "Act on the Evidence" of Chemical Weapons Use in Sudan',
@@ -137,7 +136,6 @@ const VIDEOS: Video[] = [
     playlist: 'brussels-conference-2026',
     poster: '/media/brussels-conference-sudanese-participant/poster.jpg',
     relatedPostSlug: 'brussels-conference-sudan-voices-december-2026',
-    published: false,
     i18n: {
       en: {
         title: 'A Sudanese Voice from Brussels: Hold the Islamic Movement to Account for Sudan’s War',
