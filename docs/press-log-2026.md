@@ -312,6 +312,35 @@ with Ghubaysh marked.
 
 ---
 
+## December 2026
+
+| Date | Dateline | Category | Slug | Key | Src | Commit |
+| ---- | -------- | -------- | ---- | --- | --- | ------ |
+| 04 Dec | **Brussels** | Press Release | `brussels-conference-human-rights-sudan-december-2026` | `3ac1b20e…` | `DEC` | — |
+| 05 Dec | **Brussels** | News | `brussels-conference-sudan-voices-december-2026` | `650dbcce…` | `DEC` | — |
+
+`brussels-conference-human-rights-sudan-…` (4 Dec, **Brussels**): the Conference on Human Rights
+in Sudan, held at the Press Club Brussels Europe. **Verbatim in substance**, light copy-edit only
+(an Arabic comma in the English text, zero-width spaces, the "(NGOs)" sign-off replaced by the
+house sign-off); "reported violations" kept in all three languages. The text has no signed date:
+Brussels, 4 December (the conference day) at the owner's choice. The venue is named in the
+captions only, not in the body; no speaker is named. Photo cards built from the client's photo of
+a speaker at the podium, in natural colour, and a gallery of eight of the nine photographs. The
+ninth, an exhibition poster of an injured child captioned with an attribution the text does not
+make, is not used. The event was not found in outside reporting on 6 December.
+
+`brussels-conference-sudan-voices-…` (5 Dec, **Brussels**, **News**): presents the two interviews
+recorded at the 4 December conference and published on YouTube on 5 December, Paulo Casaca
+(`-SJvfvyiDjI`) and an unnamed Sudanese participant (`6eKPBTk-y3M`), both on `/media`. Written by
+us from the videos (transcribed and checked) and the client's conference conclusions (Casaca's
+five proposals); every claim is attributed to the speaker. **Wording, owner's choice:** the
+speaker says "the Islamic Movement" and the client's title says "Muslim Brotherhood"; both are
+used, attributed, the movement described as having grown out of Sudan's Muslim Brotherhood. Photo
+cards from the client's photograph of the closing panel, natural colour. Links to the conference
+press release, which must be live first.
+
+---
+
 ## Attached documents
 
 | Article | File | Bytes |
