@@ -292,6 +292,7 @@ export const fr: Dict = {
     intro: 'Discours, interventions en panel et images de terrain de l’ICHRO et de ses partenaires.',
     filterAll: 'Toutes',
     playlists: {
+      'brussels-conference-2026': 'Conférence de Bruxelles 2026',
       'statements-2026': 'Déclarations 2026',
       'geneva-panel-2026': 'Panel de Genève 2026',
       'advocacy-2025': 'Plaidoyer 2025',

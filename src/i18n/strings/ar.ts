@@ -272,6 +272,7 @@ export const ar: Dict = {
     intro: 'كلمات ومداخلات في ندوات ولقطات ميدانية من التحالف الدولي لمنظمات حقوق الإنسان وشركائه.',
     filterAll: 'الكل',
     playlists: {
+      'brussels-conference-2026': 'مؤتمر بروكسل 2026',
       'statements-2026': 'بيانات 2026',
       'geneva-panel-2026': 'ندوة جنيف 2026',
       'advocacy-2025': 'مناصرة 2025',
