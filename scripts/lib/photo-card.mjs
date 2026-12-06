@@ -1,6 +1,6 @@
 // The client's "photo card": the square 1600x1600 statement cover the client designs
 // themselves (see the Al-Zawiya Ghara statement, August 2026) — a red-toned image band cut
-// by a diagonal, the client's badge on the cut, a navy label, the organisation in black, the
+// by a diagonal, the ICHRO emblem on the cut, a navy label, the organisation in black, the
 // headline in red, a dateline, a rule and the lead paragraph. This module reproduces that
 // layout for statements that arrive as text only, so the newsroom stays consistent.
 //
@@ -30,6 +30,9 @@ import sharp from 'sharp';
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const ASSETS = join(REPO, 'scripts', 'assets', 'photo-card');
+// The ICHRO emblem (scripts/gen-logo.mjs, November 2026), the same file as the site header
+// and structured data. It replaced the client's old "ICHR" badge on 6 December 2026.
+const EMBLEM = join(REPO, 'public', 'brand', 'ichro-emblem-1024.png');
 export const SIZE = 1600;
 
 export const CHROME =
@@ -218,7 +221,7 @@ ${rtl ? '' : '.org,.head{text-transform:uppercase}'}
     <rect width="${SIZE}" height="${SIZE}" fill="url(#edge)"/>
   </svg>
 </div>
-<img class="badge" src="${dataUri(join(ASSETS, 'badge.png'), 'image/png')}" alt="">
+<img class="badge" src="${dataUri(EMBLEM, 'image/png')}" alt="">
 <div id="text">
   <div class="label">${esc(c.label)}</div>
   <div class="org">${esc(c.org)}</div>

@@ -7,6 +7,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.55] — 2026-12-06
+
+### Changed
+
+- Photo-card covers now carry the ICHRO emblem (the November 2026 redraw, as in the site
+  header) in place of the client's old "ICHR" badge. The six covers of the two Brussels Conference
+  articles of 4 and 5 December are re-rendered with it, at the same URLs; earlier covers are
+  unchanged.
+
 ## [1.0.54] — 2026-12-06
 
 ### Changed
