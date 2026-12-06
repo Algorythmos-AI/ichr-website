@@ -5,7 +5,7 @@ August 2026), reproduced for statements that arrive as text only. Used first for
 market statement (27 October 2026). Renderer: `scripts/lib/photo-card.mjs`; generator:
 `scripts/gen-photo-card.mjs`.
 
-Layout, top to bottom: a red-toned image band cut by a diagonal · the client's badge on the
+Layout, top to bottom: a red-toned image band cut by a diagonal · the ICHRO emblem on the
 cut · a navy label · the organisation (black, capitals in EN/FR) · the headline (red) ·
 dateline and date · a short rule · the lead paragraph, justified · three red marks.
 
@@ -73,9 +73,10 @@ FORCE=1 node scripts/gen-image-variants.mjs <slug>
 
 ## Fixed decisions — don't "fix" them
 
-- The badge (`scripts/assets/photo-card/badge.png`) is cut from the client's own Al-Zawiya
-  card at its native size. It reads "ICHR": client artwork, not retouched (handbook, house
-  style). `public/logo.png` is only 200px and would print soft.
+- The badge is the ICHRO emblem, `public/brand/ichro-emblem-1024.png` (`scripts/gen-logo.mjs`),
+  the same file as the site header. Until 6 December 2026 it was the client's old "ICHR" badge,
+  cut from the Al-Zawiya card; the owner asked for the new emblem on every card from then on.
+  Covers published before that keep the old badge unless re-rendered.
 - In RTL the marker label anchors `text-anchor="end"` at the pin's right: with
   `direction="rtl"`, "end" is the **left** edge of the text.
 - `text-wrap: balance` on the org and headline is what stops "L'HOMME" sitting alone on a line.
