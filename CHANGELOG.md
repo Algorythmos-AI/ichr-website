@@ -7,6 +7,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.56] — 2026-12-09
+
+### Added
+
+- Six more videos from the Brussels Conference on Human Rights in Sudan (4 December 2026) on
+  `/media`, in all three languages: the conference overview and interviews with Andy Vermaut,
+  Paulo Casaca (on extending the arms embargo to all of Sudan), Manel Msalmi, Iulia Paskevska and
+  Amina Nsenga Lutumba Ndoy. Each links to the conference press release.
+
 ## [1.0.55] — 2026-12-06
 
 ### Changed

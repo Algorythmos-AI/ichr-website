@@ -88,6 +88,212 @@ export interface Video {
 // responsive variants and manifest entries are all still here and still test-validated, so
 // re-listing a video is exactly one deleted line.
 const VIDEOS: Video[] = [
+  // Six more videos from the Conference on Human Rights in Sudan, Brussels, 4 December 2026,
+  // uploaded 8 December 2026 (UTC): the conference overview and five Geneva Times interviews.
+  // All six point at the conference press release (prisma/seed-press-release-brussels-conference-sudan.mjs),
+  // which is already live, so they ship listed in one release. Every claim in a summary is the
+  // speaker's and is attributed as such. Name forms follow the existing site copy: آندي فيرمو,
+  // منال مسلمي, "Post Versa". "Iulia Paskevska" is taken from her conference name card.
+  // Posters: the Coalition's own YouTube thumbnails.
+  {
+    slug: 'brussels-conference-overview',
+    youtubeId: 'xfzBnzeONAc',
+    uploadDate: '2026-12-08',
+    eventDate: '2026-12-04',
+    durationSeconds: 133,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-overview/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Brussels Conference on Human Rights in Sudan: Calls for Peace, Justice and Accountability',
+        speaker: 'Conference overview · Press Club Brussels Europe',
+        location: 'Brussels',
+        summary:
+          'An overview of the conference: human rights advocates, researchers and civil society examined the toll of the war on civilians in Darfur, Kordofan, the Blue Nile and central Sudan, and called for an emergency UN Security Council session, an arms embargo covering all of Sudan, wider international criminal jurisdiction and justice for victims.',
+      },
+      ar: {
+        title: 'مؤتمر بروكسل لحقوق الإنسان في السودان: دعوات إلى السلام والعدالة والمساءلة',
+        speaker: 'عرض عام للمؤتمر · نادي الصحافة في بروكسل',
+        location: 'بروكسل',
+        summary:
+          'عرض عام للمؤتمر: بحث مدافعون عن حقوق الإنسان وباحثون وممثلون عن المجتمع المدني ما خلّفته الحرب على المدنيين في دارفور وكردفان والنيل الأزرق ووسط السودان، ودعوا إلى جلسة طارئة لمجلس الأمن الدولي، وحظر أسلحة يشمل السودان كله، وتوسيع الولاية الجنائية الدولية، وتحقيق العدالة للضحايا.',
+      },
+      fr: {
+        title:
+          'Conférence de Bruxelles sur les droits de l’homme au Soudan : appels à la paix, à la justice et à la responsabilité',
+        speaker: 'Présentation de la conférence · Press Club Brussels Europe',
+        location: 'Bruxelles',
+        summary:
+          "Une présentation de la conférence : défenseurs des droits de l'homme, chercheurs et société civile ont examiné le coût de la guerre pour les civils au Darfour, au Kordofan, dans le Nil Bleu et au centre du Soudan, et ont appelé à une session d'urgence du Conseil de sécurité de l'ONU, à un embargo sur les armes couvrant tout le Soudan, à l'élargissement de la compétence pénale internationale et à la justice pour les victimes.",
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-andy-vermaut',
+    youtubeId: 'rgF8WuQp9Wk',
+    uploadDate: '2026-12-08',
+    eventDate: '2026-12-04',
+    durationSeconds: 298,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-andy-vermaut/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Andy Vermaut: Europe Is Too Silent on Sudan',
+        speaker: 'Andy Vermaut · Post Versa; ICHRO representative in Brussels',
+        location: 'Brussels',
+        summary:
+          'A co-organiser of the conference, Andy Vermaut says Europe has stayed too silent on a war he says has killed more than 100,000 people, calls for sanctions on the Russian influence and assets he sees fuelling it, and describes how the Coalition is raising Sudan with Belgian and European institutions. In English.',
+      },
+      ar: {
+        title: 'آندي فيرمو: أوروبا تلتزم صمتًا مفرطًا تجاه السودان',
+        speaker: 'آندي فيرمو · بوست فيرسا؛ ممثل التحالف الدولي لمنظمات حقوق الإنسان في بروكسل',
+        location: 'بروكسل',
+        summary:
+          'يقول آندي فيرمو، أحد المنظّمين المشاركين للمؤتمر، إن أوروبا تلتزم صمتًا مفرطًا تجاه حرب يقول إنها أودت بحياة أكثر من مئة ألف شخص، ويدعو إلى فرض عقوبات على النفوذ والأصول الروسية التي يرى أنها تؤجج الحرب، ويشرح كيف يطرح التحالف قضية السودان على المؤسسات البلجيكية والأوروبية. بالإنجليزية.',
+      },
+      fr: {
+        title: 'Andy Vermaut : l’Europe reste trop silencieuse sur le Soudan',
+        speaker: 'Andy Vermaut · Post Versa ; représentant de l’ICHRO à Bruxelles',
+        location: 'Bruxelles',
+        summary:
+          "Co-organisateur de la conférence, Andy Vermaut estime que l'Europe reste trop silencieuse sur une guerre qui, selon lui, a fait plus de 100 000 morts, appelle à sanctionner l'influence et les avoirs russes qui, à ses yeux, l'alimentent, et explique comment la Coalition porte la question soudanaise auprès des institutions belges et européennes. En anglais.",
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-paulo-casaca-arms-embargo',
+    youtubeId: 'c4dqYFKYENI',
+    uploadDate: '2026-12-08',
+    eventDate: '2026-12-04',
+    durationSeconds: 348,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-paulo-casaca-arms-embargo/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Paulo Casaca: Extend the Arms Embargo to All of Sudan',
+        speaker: 'Paulo Casaca · Former Member of the European Parliament',
+        location: 'Brussels',
+        summary:
+          'Ahead of the 11 December deadline to renew UN arms sanctions on Darfur, Paulo Casaca urges EU members of the Security Council to extend the embargo to the whole of Sudan, including dual-use chemicals, and says everyone involved in what he describes as a chemical weapons programme must be prosecuted. In English.',
+      },
+      ar: {
+        title: 'باولو كاساكا: يجب توسيع حظر الأسلحة ليشمل السودان كله',
+        speaker: 'باولو كاساكا · عضو سابق في البرلمان الأوروبي',
+        location: 'بروكسل',
+        summary:
+          'قبل انتهاء مهلة تجديد عقوبات الأمم المتحدة على الأسلحة في دارفور في 11 ديسمبر، يحثّ باولو كاساكا الدول الأعضاء في الاتحاد الأوروبي في مجلس الأمن على توسيع الحظر ليشمل السودان كله، بما في ذلك المواد الكيميائية ذات الاستخدام المزدوج، ويقول إن كل من شارك فيما يصفه ببرنامج للأسلحة الكيميائية يجب أن يُلاحق قضائيًا. بالإنجليزية.',
+      },
+      fr: {
+        title: 'Paulo Casaca : étendre l’embargo sur les armes à tout le Soudan',
+        speaker: 'Paulo Casaca · Ancien député européen',
+        location: 'Bruxelles',
+        summary:
+          "À l'approche de l'échéance du 11 décembre pour le renouvellement des sanctions de l'ONU sur les armes au Darfour, Paulo Casaca exhorte les membres européens du Conseil de sécurité à étendre l'embargo à tout le Soudan, produits chimiques à double usage compris, et affirme que tous ceux qui ont participé à ce qu'il décrit comme un programme d'armes chimiques doivent être poursuivis. En anglais.",
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-manel-msalmi',
+    youtubeId: '4JtxVzsC0E8',
+    uploadDate: '2026-12-08',
+    eventDate: '2026-12-04',
+    durationSeconds: 196,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-manel-msalmi/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Manel Msalmi: Justice for Sudan’s Women and Girls',
+        speaker: 'Manel Msalmi · President, European Association for the Defence of Minorities',
+        location: 'Brussels',
+        summary:
+          'Manel Msalmi, who moderated the conference’s second panel, calls for an end to violence against women, support for Sudanese women and girls who survived sexual violence and persecution, help for refugees and humanitarian aid, and asks the EU to back a ceasefire and investigations into chemical weapons use. In English.',
+      },
+      ar: {
+        title: 'منال مسلمي: العدالة لنساء السودان وفتياته',
+        speaker: 'منال مسلمي · رئيسة الرابطة الأوروبية للدفاع عن الأقليات',
+        location: 'بروكسل',
+        summary:
+          'تدعو منال مسلمي، التي أدارت الجلسة الثانية للمؤتمر، إلى وقف العنف ضد النساء، ودعم النساء والفتيات السودانيات الناجيات من العنف الجنسي والاضطهاد، ومساندة اللاجئين وإيصال المساعدات الإنسانية، وتطالب الاتحاد الأوروبي بدعم وقف إطلاق النار والتحقيق في استخدام الأسلحة الكيميائية. بالإنجليزية.',
+      },
+      fr: {
+        title: 'Manel Msalmi : justice pour les femmes et les filles du Soudan',
+        speaker: 'Manel Msalmi · Présidente de l’Association européenne pour la défense des minorités',
+        location: 'Bruxelles',
+        summary:
+          "Manel Msalmi, qui a modéré le deuxième panel de la conférence, appelle à mettre fin aux violences contre les femmes, à soutenir les femmes et les filles soudanaises victimes de violences sexuelles et de persécutions, à aider les réfugiés et à acheminer l'aide humanitaire, et demande à l'UE de soutenir un cessez-le-feu et des enquêtes sur l'emploi d'armes chimiques. En anglais.",
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-iulia-paskevska',
+    youtubeId: 'wLDP1DROU18',
+    uploadDate: '2026-12-08',
+    eventDate: '2026-12-04',
+    durationSeconds: 214,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-iulia-paskevska/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Iulia Paskevska: Sanctions Only Matter If They Work',
+        speaker: 'Iulia Paskevska · Human rights expert',
+        location: 'Brussels',
+        summary:
+          'Ukrainian human rights expert Iulia Paskevska says Russia’s growing diplomatic and economic role helps keep the war in Sudan going, argues that European sanctions need effective implementation and new monitoring mechanisms, and urges the EU to support Sudanese human rights organisations and a roadmap for protecting civilians. In English.',
+      },
+      ar: {
+        title: 'يوليا باسكيفسكا: لا قيمة للعقوبات ما لم تُطبَّق بفعالية',
+        speaker: 'يوليا باسكيفسكا · خبيرة في حقوق الإنسان',
+        location: 'بروكسل',
+        summary:
+          'تقول خبيرة حقوق الإنسان الأوكرانية يوليا باسكيفسكا إن الدور الدبلوماسي والاقتصادي المتنامي لروسيا يُسهم في استمرار الحرب في السودان، وترى أن العقوبات الأوروبية تحتاج إلى تطبيق فعّال وآليات جديدة لمراقبته، وتدعو الاتحاد الأوروبي إلى دعم منظمات حقوق الإنسان السودانية ووضع خارطة طريق لحماية المدنيين. بالإنجليزية.',
+      },
+      fr: {
+        title: 'Iulia Paskevska : des sanctions n’ont de sens que si elles sont appliquées',
+        speaker: 'Iulia Paskevska · Experte en droits de l’homme',
+        location: 'Bruxelles',
+        summary:
+          "Experte ukrainienne des droits de l'homme, Iulia Paskevska estime que le rôle diplomatique et économique croissant de la Russie contribue à prolonger la guerre au Soudan, plaide pour une application effective des sanctions européennes assortie de nouveaux mécanismes de suivi, et appelle l'UE à soutenir les organisations soudanaises de défense des droits de l'homme et une feuille de route pour la protection des civils. En anglais.",
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-amina-lutumba-ndoy',
+    youtubeId: 'G2rKOzZGlSY',
+    uploadDate: '2026-12-08',
+    eventDate: '2026-12-04',
+    durationSeconds: 233,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-amina-lutumba-ndoy/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Amina Nsenga Lutumba Ndoy: Justice for Kanabi Women in Sudan',
+        speaker: 'Amina Nsenga Lutumba Ndoy · Founder and President, Empowering Women International',
+        location: 'Brussels',
+        summary:
+          'Amina Nsenga Lutumba Ndoy, who presented a working paper on women and single-parent households in the Kanabi communities of Al Jazirah, calls for practical support for women who have lost their homes and papers, rejects discrimination on grounds of religion, colour or ethnicity, and describes Kanabi women as actors of peace. In French.',
+      },
+      ar: {
+        title: 'أمينة نسينغا لوتومبا ندوي: العدالة لنساء الكنابي في السودان',
+        speaker: 'أمينة نسينغا لوتومبا ندوي · مؤسِّسة منظمة «إمباورينغ وومن إنترناشونال» ورئيستها',
+        location: 'بروكسل',
+        summary:
+          'تدعو أمينة نسينغا لوتومبا ندوي، التي قدّمت ورقة عمل حول النساء والأسر أحادية الوالد في مجتمعات الكنابي بالجزيرة، إلى دعم عملي للنساء اللواتي فقدن منازلهن ووثائقهن، وترفض التمييز على أساس الدين أو اللون أو العرق، وتصف نساء الكنابي بأنهن فاعلات من أجل السلام. بالفرنسية.',
+      },
+      fr: {
+        title: 'Amina Nsenga Lutumba Ndoy : justice pour les femmes des Kanabi au Soudan',
+        speaker: 'Amina Nsenga Lutumba Ndoy · Fondatrice et présidente d’Empowering Women International',
+        location: 'Bruxelles',
+        summary:
+          "Amina Nsenga Lutumba Ndoy, qui a présenté un document de travail sur les femmes et les familles monoparentales des communautés Kanabi d'Al-Jazira, appelle à un soutien concret aux femmes qui ont perdu leur maison et leurs papiers, rejette toute discrimination fondée sur la religion, la couleur ou l'origine ethnique, et décrit les femmes des Kanabi comme des actrices de paix. En français.",
+      },
+    },
+  },
   // Two interviews from the Conference on Human Rights in Sudan, Brussels, 4 December 2026,
   // uploaded 5 December 2026. Both are presented by the News article
   // brussels-conference-sudan-voices-december-2026 (prisma/seed-news-brussels-conference-voices.mjs),
