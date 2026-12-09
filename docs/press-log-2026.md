@@ -318,6 +318,7 @@ with Ghubaysh marked.
 | ---- | -------- | -------- | ---- | --- | --- | ------ |
 | 04 Dec | **Brussels** | Press Release | `brussels-conference-human-rights-sudan-december-2026` | `3ac1b20e…` | `DEC` | — |
 | 05 Dec | **Brussels** | News | `brussels-conference-sudan-voices-december-2026` | `650dbcce…` | `DEC` | — |
+| 08 Dec | Geneva | Statement | `condemnation-shelling-civilians-abu-sakin-north-darfur-december-2026` | `c5b4150d…` | `DEC/2` | — |
 
 `brussels-conference-human-rights-sudan-…` (4 Dec, **Brussels**): the Conference on Human Rights
 in Sudan, held at the Press Club Brussels Europe. **Verbatim in substance**, light copy-edit only
@@ -339,6 +340,16 @@ used, attributed, the movement described as having grown out of Sudan's Muslim B
 cards from the client's photograph of the closing panel, natural colour. Links to the conference
 press release, which must be live first.
 
+`condemnation-shelling-civilians-abu-sakin-…` (8 Dec, Geneva): condemnation of the shelling of three
+vehicles carrying civilians and food supplies in the Abu Sakin area of North Darfur on 7 December
+(about twenty killed, per the Darfur Victims Advocacy Organization, which attributed the attack to
+the SAF). **Verbatim in substance**, hedges kept in all three languages. The body's source name
+("Advocacy") differs from signatory 10 ("Darfur Victims Support Organization (DVSO)"); kept as
+written, at the owner's choice. The ten co-signing organisations are listed as printed, and the
+client's signed PDF is attached. Geneva at the owner's choice (the PDF names no city). **Not
+independently confirmed** on 10 December. Abu Sakin's exact position is not established, so the
+map cards mark North Darfur rather than a village pin.
+
 ---
 
 ## Attached documents
@@ -350,6 +361,7 @@ press release, which must be live first.
 | Al-Zawiya Ghara | `statement.en.pdf` | 1,090,633 |
 | UPR-54 | `upr-54-joint-submission.pdf` | 5,768,269 |
 | Geneva civil-society panel | `statement.en.pdf` | 1,286,066 |
+| Abu Sakin | `statement.en.pdf` | 719,178 |
 
 Language comes from the `<name>.<lang>.pdf` filename suffix, so no hand-maintained map can
 drift. A document whose language differs from the page shows an "in English" note.
