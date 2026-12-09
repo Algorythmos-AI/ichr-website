@@ -7,6 +7,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.57] — 2026-12-10
+
+### Added
+
+- Covers (map photo cards, EN/AR/FR) and the client's signed PDF for the 8 December 2026
+  statement condemning the shelling of civilians in Abu Sakin, North Darfur. The article is
+  seeded after this release is live.
+
 ## [1.0.56] — 2026-12-09
 
 ### Added
