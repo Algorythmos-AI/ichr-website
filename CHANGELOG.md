@@ -7,6 +7,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.59] — 2026-12-10
+
+### Security
+
+- Five moderate dependency advisories cleared, all in build-time packages: css-what 8.1.0 for
+  `svgo` (GHSA-9j36-46c5-8qff, GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4) and glob 14.0.6 for
+  `@vercel/nft` (GHSA-qxr8-q827-836c, GHSA-c6wh-w8c3-cv3g), both through scoped overrides.
+  css-what 8 is ESM-only, which svgo already loads as ESM.
+
 ## [1.0.58] — 2026-12-10
 
 ### Added
