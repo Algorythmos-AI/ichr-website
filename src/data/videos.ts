@@ -88,6 +88,150 @@ export interface Video {
 // responsive variants and manifest entries are all still here and still test-validated, so
 // re-listing a video is exactly one deleted line.
 const VIDEOS: Video[] = [
+  // Four full conference addresses from the Conference on Human Rights in Sudan, Brussels,
+  // 4 December 2026, uploaded 10 December 2026 (UTC): Andy Vermaut, Iulia Paskevska, Hamed Omer
+  // Hawi and Paulo Casaca. They are the speeches from the platform, distinct from the shorter
+  // interviews above. Copy is built only from the title cards the client supplied; every claim is
+  // the speaker's and is attributed as such. Name forms follow the existing site copy (آندي فيرمو,
+  // بوست فيرسا, باولو كاساكا, Iulia Paskevska). Posters: the YouTube frame with the letterbox
+  // removed (640×360); re-run add-video with FORCE=1 once YouTube serves the HD thumbnail.
+  {
+    slug: 'brussels-conference-andy-vermaut-address',
+    youtubeId: 'CSSwdKvvzAI',
+    uploadDate: '2026-12-10',
+    eventDate: '2026-12-04',
+    durationSeconds: 1857,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-andy-vermaut-address/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Andy Vermaut: External Interventions in the War in Sudan',
+        speaker: 'Andy Vermaut · President, Post Versa – Association for the Defence of Fundamental Rights',
+        location: 'Brussels',
+        summary:
+          'In his address to the conference, Andy Vermaut examines foreign involvement in the war in Sudan, focusing on what he describes as Egyptian airstrikes targeting Sudanese gold miners and Saudi support for the Muslim Brotherhood, and on what that involvement means for civilians. In English.',
+      },
+      ar: {
+        title: 'آندي فيرمو: التدخلات الخارجية في الحرب في السودان',
+        speaker: 'آندي فيرمو · رئيس بوست فيرسا – جمعية الدفاع عن الحقوق الأساسية',
+        location: 'بروكسل',
+        summary:
+          'في كلمته أمام المؤتمر، يتناول آندي فيرمو التدخل الأجنبي في الحرب في السودان، مركّزًا على ما يصفه بغارات جوية مصرية تستهدف المعدّنين السودانيين في مناطق تعدين الذهب، وبدعم سعودي لجماعة الإخوان المسلمين، وعلى ما يعنيه هذا التدخل للمدنيين. بالإنجليزية.',
+      },
+      fr: {
+        title: 'Andy Vermaut : les interventions étrangères dans la guerre au Soudan',
+        speaker:
+          'Andy Vermaut · Président de Post Versa – Association pour la défense des droits fondamentaux',
+        location: 'Bruxelles',
+        summary:
+          "Dans son intervention à la conférence, Andy Vermaut examine l'implication étrangère dans la guerre au Soudan, en s'attachant à ce qu'il décrit comme des frappes aériennes égyptiennes visant des orpailleurs soudanais et un soutien saoudien aux Frères musulmans, et à ce que cette implication signifie pour les civils. En anglais.",
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-iulia-paskevska-address',
+    youtubeId: 'n0n0FnRMVLM',
+    uploadDate: '2026-12-10',
+    eventDate: '2026-12-04',
+    durationSeconds: 1001,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-iulia-paskevska-address/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Iulia Paskevska: Russia and the Islamic Movement in Sudan’s Armed Forces',
+        speaker:
+          'Dr. Iulia Paskevska · Lawyer and professor, International Movement for the Rights of Victims of Russian Aggression',
+        location: 'Brussels',
+        summary:
+          'In her address to the conference, Dr. Iulia Paskevska traces Russia’s relations with the leadership of the Islamic Movement within the Sudanese Armed Forces: Moscow’s growing involvement from 2017, the gold trade and access to the Red Sea, and the political and military ties that followed the outbreak of war in 2023. In English.',
+      },
+      ar: {
+        title: 'يوليا باسكيفسكا: روسيا والحركة الإسلامية داخل القوات المسلحة السودانية',
+        speaker: 'د. يوليا باسكيفسكا · محامية وأستاذة جامعية، الحركة الدولية لحقوق ضحايا العدوان الروسي',
+        location: 'بروكسل',
+        summary:
+          'في كلمتها أمام المؤتمر، تستعرض د. يوليا باسكيفسكا علاقات روسيا بقيادة الحركة الإسلامية داخل القوات المسلحة السودانية: تنامي الانخراط الروسي منذ عام 2017، وتجارة الذهب والوصول إلى البحر الأحمر، والروابط السياسية والعسكرية التي أعقبت اندلاع الحرب في عام 2023. بالإنجليزية.',
+      },
+      fr: {
+        title: 'Iulia Paskevska : la Russie et le Mouvement islamique au sein des forces armées soudanaises',
+        speaker:
+          'Dr Iulia Paskevska · Avocate et professeure, Mouvement international pour les droits des victimes de l’agression russe',
+        location: 'Bruxelles',
+        summary:
+          "Dans son intervention à la conférence, Iulia Paskevska retrace les relations de la Russie avec la direction du Mouvement islamique au sein des forces armées soudanaises : l'implication croissante de Moscou depuis 2017, le commerce de l'or et l'accès à la mer Rouge, puis les liens politiques et militaires noués après le déclenchement de la guerre en 2023. En anglais.",
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-hamed-omer-hawi-address',
+    youtubeId: 'F0_GvxN1fmA',
+    uploadDate: '2026-12-10',
+    eventDate: '2026-12-04',
+    durationSeconds: 675,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-hamed-omer-hawi-address/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Hamed Omer Hawi: How the War Strips Rural Sudan of Its Livelihoods and Rights',
+        speaker:
+          'Dr. Hamed Omer Hawi · Former Head of the Department of Political Science, University of Juba',
+        location: 'Brussels',
+        summary:
+          'In his address to the conference, Dr. Hamed Omer Hawi describes how the war deprives rural communities of their sources of income and their fundamental rights, and sets out the constitutional rights of rural residents and of the Kanabi communities in Sudan. In English.',
+      },
+      ar: {
+        title: 'حامد عمر حاوي: كيف تحرم الحرب ريف السودان من مصادر رزقه وحقوقه',
+        speaker: 'د. حامد عمر حاوي · الرئيس السابق لقسم العلوم السياسية، جامعة جوبا',
+        location: 'بروكسل',
+        summary:
+          'في كلمته أمام المؤتمر، يصف د. حامد عمر حاوي كيف تحرم الحرب المجتمعات الريفية من مصادر دخلها ومن حقوقها الأساسية، ويعرض الحقوق الدستورية لسكان الريف ولمجتمعات الكنابي في السودان. بالإنجليزية.',
+      },
+      fr: {
+        title: 'Hamed Omer Hawi : comment la guerre prive le Soudan rural de ses revenus et de ses droits',
+        speaker: 'Dr Hamed Omer Hawi · Ancien chef du département de science politique, Université de Djouba',
+        location: 'Bruxelles',
+        summary:
+          'Dans son intervention à la conférence, Hamed Omer Hawi décrit comment la guerre prive les communautés rurales de leurs sources de revenus et de leurs droits fondamentaux, et expose les droits constitutionnels des habitants des zones rurales et des communautés kanabi au Soudan. En anglais.',
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-paulo-casaca-address',
+    youtubeId: 'VLHG4IEAsvA',
+    uploadDate: '2026-12-10',
+    eventDate: '2026-12-04',
+    durationSeconds: 597,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-paulo-casaca-address/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Paulo Casaca: A Sudan-Wide Arms Embargo That Covers Dual-Use Chemicals',
+        speaker: 'Paulo Casaca · Former Member of the European Parliament',
+        location: 'Brussels',
+        summary:
+          'In his address to the conference, Paulo Casaca calls on EU member states on the UN Security Council to support extending the arms embargo on Darfur to the entire territory of Sudan, with an explicit provision covering dual-use chemical materials. In English.',
+      },
+      ar: {
+        title: 'باولو كاساكا: حظر أسلحة يشمل السودان كله والمواد الكيميائية ذات الاستخدام المزدوج',
+        speaker: 'باولو كاساكا · عضو سابق في البرلمان الأوروبي',
+        location: 'بروكسل',
+        summary:
+          'في كلمته أمام المؤتمر، يدعو باولو كاساكا الدول الأعضاء في الاتحاد الأوروبي داخل مجلس الأمن الدولي إلى دعم توسيع حظر الأسلحة المفروض على دارفور ليشمل كامل أراضي السودان، مع نص صريح يشمل المواد الكيميائية ذات الاستخدام المزدوج. بالإنجليزية.',
+      },
+      fr: {
+        title:
+          'Paulo Casaca : un embargo sur les armes étendu à tout le Soudan et aux produits chimiques à double usage',
+        speaker: 'Paulo Casaca · Ancien député européen',
+        location: 'Bruxelles',
+        summary:
+          "Dans son intervention à la conférence, Paulo Casaca appelle les États membres de l'UE siégeant au Conseil de sécurité de l'ONU à soutenir l'extension de l'embargo sur les armes visant le Darfour à l'ensemble du territoire soudanais, avec une disposition explicite couvrant les matières chimiques à double usage. En anglais.",
+      },
+    },
+  },
   // Six more videos from the Conference on Human Rights in Sudan, Brussels, 4 December 2026,
   // uploaded 8 December 2026 (UTC): the conference overview and five Geneva Times interviews.
   // All six point at the conference press release (prisma/seed-press-release-brussels-conference-sudan.mjs),
