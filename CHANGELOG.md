@@ -7,6 +7,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.60] — 2026-12-10
+
+### Added
+
+- A fifth Brussels Conference address on `/media`, in English, Arabic and French: Dr. Mohamed Ali
+  of the Coalition on the indiscriminate bombardment of civilian areas in the Nuba Mountains,
+  Kordofan and Darfur (8:48). It links to the conference press release.
+
 ## [1.0.59] — 2026-12-10
 
 ### Security

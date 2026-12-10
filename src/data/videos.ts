@@ -88,6 +88,44 @@ export interface Video {
 // responsive variants and manifest entries are all still here and still test-validated, so
 // re-listing a video is exactly one deleted line.
 const VIDEOS: Video[] = [
+  // A fifth address from the same conference, uploaded later on 10 December 2026: Dr. Mohamed Ali
+  // of the Coalition. Copy is built from the client's caption; the attribution of the bombardment
+  // is the speaker's and is kept as such. Speaker forms follow his Geneva entry below. Poster as
+  // for the four addresses that follow (letterbox removed, 640×360).
+  {
+    slug: 'brussels-conference-mohamed-ali-address',
+    youtubeId: 'Eb-fEZBUiJg',
+    uploadDate: '2026-12-10',
+    eventDate: '2026-12-04',
+    durationSeconds: 528,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-mohamed-ali-address/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Dr. Mohamed Ali: The Bombardment of Civilians in the Nuba Mountains, Kordofan and Darfur',
+        speaker: 'Dr. Mohamed Ali · International Coalition of Human Rights Organizations',
+        location: 'Brussels',
+        summary:
+          'In his address to the conference, Dr. Mohamed Ali, Media Relations Officer of the Coalition, sheds light on the indiscriminate bombardment of densely populated civilian areas across the Nuba Mountains, Kordofan and Darfur, which he attributes to Islamist forces allied with the former regime. In English.',
+      },
+      ar: {
+        title: 'د. محمد علي: قصف المدنيين في جبال النوبة وكردفان ودارفور',
+        speaker: 'الدكتور محمد علي · التحالف الدولي لمنظمات حقوق الإنسان',
+        location: 'بروكسل',
+        summary:
+          'في كلمته أمام المؤتمر، يسلّط الدكتور محمد علي، مسؤول العلاقات الإعلامية في التحالف، الضوء على القصف العشوائي للمناطق المدنية المكتظة بالسكان في جبال النوبة وكردفان ودارفور، الذي ينسبه إلى القوات الإسلامية المتحالفة مع النظام السابق. بالإنجليزية.',
+      },
+      fr: {
+        title: 'Dr Mohamed Ali : le bombardement des civils dans les monts Nouba, au Kordofan et au Darfour',
+        speaker:
+          'Dr Mohamed Ali · Coalition internationale des organisations de défense des droits de l’homme',
+        location: 'Bruxelles',
+        summary:
+          'Dans son intervention à la conférence, le Dr Mohamed Ali, chargé des relations avec les médias de la Coalition, met en lumière les bombardements aveugles de zones civiles densément peuplées dans les monts Nouba, au Kordofan et au Darfour, qu’il attribue à des forces islamistes alliées à l’ancien régime. En anglais.',
+      },
+    },
+  },
   // Four full conference addresses from the Conference on Human Rights in Sudan, Brussels,
   // 4 December 2026, uploaded 10 December 2026 (UTC): Andy Vermaut, Iulia Paskevska, Hamed Omer
   // Hawi and Paulo Casaca. They are the speeches from the platform, distinct from the shorter
