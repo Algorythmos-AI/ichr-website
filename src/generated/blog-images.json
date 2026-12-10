@@ -1389,6 +1389,20 @@
       1200
     ]
   },
+  "/media/brussels-conference-andy-vermaut-address/poster.jpg": {
+    "w": 640,
+    "h": 360,
+    "widths": [
+      400
+    ]
+  },
+  "/media/brussels-conference-hamed-omer-hawi-address/poster.jpg": {
+    "w": 640,
+    "h": 360,
+    "widths": [
+      400
+    ]
+  },
   "/media/brussels-conference-iulia-paskevska/poster.jpg": {
     "w": 1280,
     "h": 720,
@@ -1396,6 +1410,13 @@
       400,
       800,
       1200
+    ]
+  },
+  "/media/brussels-conference-iulia-paskevska-address/poster.jpg": {
+    "w": 640,
+    "h": 360,
+    "widths": [
+      400
     ]
   },
   "/media/brussels-conference-manel-msalmi/poster.jpg": {
@@ -1423,6 +1444,13 @@
       400,
       800,
       1200
+    ]
+  },
+  "/media/brussels-conference-paulo-casaca-address/poster.jpg": {
+    "w": 640,
+    "h": 360,
+    "widths": [
+      400
     ]
   },
   "/media/brussels-conference-paulo-casaca-arms-embargo/poster.jpg": {

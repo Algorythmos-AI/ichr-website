@@ -7,6 +7,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.58] — 2026-12-10
+
+### Added
+
+- Four full addresses from the Brussels Conference on Human Rights in Sudan (4 December 2026) on
+  `/media`, in all three languages: Andy Vermaut on external interventions in the war, Iulia
+  Paskevska on Russia and the Islamic Movement within the Sudanese Armed Forces, Hamed Omer Hawi on
+  rural communities and the Kanabi, and Paulo Casaca on a Sudan-wide arms embargo covering dual-use
+  chemicals. Each links to the conference press release.
+
 ## [1.0.57] — 2026-12-10
 
 ### Added
