@@ -7,6 +7,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.61] — 2026-12-10
+
+### Added
+
+- A sixth Brussels Conference address on `/media`, in English, Arabic and French: Al-Sadiq Rabih of
+  the Sudanese-Belgian Friendship Organization on ending the war, protecting civilians and
+  accountability for chemical weapons (9:24, in Arabic). It links to the conference press release.
+
 ## [1.0.60] — 2026-12-10
 
 ### Added
