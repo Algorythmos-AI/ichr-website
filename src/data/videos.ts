@@ -88,6 +88,44 @@ export interface Video {
 // responsive variants and manifest entries are all still here and still test-validated, so
 // re-listing a video is exactly one deleted line.
 const VIDEOS: Video[] = [
+  // A sixth address from the same conference, uploaded later on 10 December 2026: Al-Sadiq Rabih of
+  // the Sudanese-Belgian Friendship Organization, speaking in Arabic. Copy is built from the
+  // client's caption; the chemical-weapons findings are cited by the speaker and attributed to him.
+  // Organisation name as the client gave it for this video. Poster as below (640×360).
+  {
+    slug: 'brussels-conference-al-sadiq-rabih-address',
+    youtubeId: 'j-W39D3xHSs',
+    uploadDate: '2026-12-10',
+    eventDate: '2026-12-04',
+    durationSeconds: 564,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-al-sadiq-rabih-address/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Al-Sadiq Rabih: Ending the War, Protecting Civilians and Accountability for Chemical Weapons',
+        speaker: 'Al-Sadiq Rabih · Sudanese-Belgian Friendship Organization',
+        location: 'Brussels',
+        summary:
+          'In his address to the conference, Al-Sadiq Rabih calls for ending the war, protecting civilians and justice for victims. On chemical weapons, he cites the United States’ formal determination of April 2025 and independent investigations that, he says, document the use of chlorine gas as a weapon in Khartoum, Kordofan and Darfur. In Arabic.',
+      },
+      ar: {
+        title: 'الصادق رابح: إنهاء الحرب وحماية المدنيين والمساءلة عن الأسلحة الكيميائية',
+        speaker: 'الصادق رابح · منظمة الصداقة السودانية البلجيكية',
+        location: 'بروكسل',
+        summary:
+          'في كلمته أمام المؤتمر، يدعو الصادق رابح إلى إنهاء الحرب وحماية المدنيين وتحقيق العدالة للضحايا. وفي ملف الأسلحة الكيميائية، يستشهد بالقرار الرسمي الذي أصدرته الولايات المتحدة في أبريل 2025، وبتحقيقات مستقلة يقول إنها وثّقت استخدام غاز الكلور سلاحاً في الخرطوم وكردفان ودارفور. بالعربية.',
+      },
+      fr: {
+        title:
+          'Al-Sadiq Rabih : fin de la guerre, protection des civils et responsabilité pour les armes chimiques',
+        speaker: 'Al-Sadiq Rabih · Organisation d’amitié soudano-belge',
+        location: 'Bruxelles',
+        summary:
+          'Dans son intervention à la conférence, Al-Sadiq Rabih appelle à mettre fin à la guerre, à protéger les civils et à rendre justice aux victimes. Sur les armes chimiques, il cite la détermination officielle des États-Unis d’avril 2025 et des enquêtes indépendantes qui, selon lui, documentent l’usage du chlore comme arme à Khartoum, au Kordofan et au Darfour. En arabe.',
+      },
+    },
+  },
   // A fifth address from the same conference, uploaded later on 10 December 2026: Dr. Mohamed Ali
   // of the Coalition. Copy is built from the client's caption; the attribution of the bombardment
   // is the speaker's and is kept as such. Speaker forms follow his Geneva entry below. Poster as
