@@ -7,6 +7,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.62] — 2026-12-12
+
+### Added
+
+- A seventh Brussels Conference address on `/media`, in English, Arabic and French: Paulo Casaca,
+  former Member of the European Parliament, presenting five legislative and policy proposals for
+  the European institutions (10:13, in English). It links to the conference press release.
+
 ## [1.0.61] — 2026-12-10
 
 ### Added
