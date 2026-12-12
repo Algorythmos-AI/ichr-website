@@ -88,6 +88,44 @@ export interface Video {
 // responsive variants and manifest entries are all still here and still test-validated, so
 // re-listing a video is exactly one deleted line.
 const VIDEOS: Video[] = [
+  // Paulo Casaca's closing address to the same conference, uploaded 11 December 2026: five
+  // legislative and policy proposals for the European institutions, presented on behalf of the
+  // Coalition's advocacy networks. Spoken in English (checked against YouTube's captions). Copy is
+  // built from the client's caption and the speech itself. Poster cropped from sddefault (640×360).
+  {
+    slug: 'brussels-conference-paulo-casaca-proposals',
+    youtubeId: 'WYCXvLqs3-s',
+    uploadDate: '2026-12-11',
+    eventDate: '2026-12-04',
+    durationSeconds: 613,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-paulo-casaca-proposals/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title: 'Paulo Casaca: Five Legislative and Policy Proposals for the European Institutions on Sudan',
+        speaker: 'Paulo Casaca · Former Member of the European Parliament',
+        location: 'Brussels',
+        summary:
+          'Closing the conference, Paulo Casaca presents five legislative and policy proposals for the European institutions on behalf of the Coalition’s advocacy networks: chemical-weapons accountability and an arms embargo extended to all of Sudan; sanctions on militias and their front networks; international justice beyond Darfur; EU diplomacy conditioned on human rights; and a European Parliament hearing in early 2027. In English.',
+      },
+      ar: {
+        title: 'باولو كاساكا: خمسة مقترحات تشريعية وسياسية للمؤسسات الأوروبية بشأن السودان',
+        speaker: 'باولو كاساكا · عضو سابق في البرلمان الأوروبي',
+        location: 'بروكسل',
+        summary:
+          'في ختام المؤتمر، يقدّم باولو كاساكا باسم شبكات المناصرة في التحالف خمسة مقترحات تشريعية وسياسية للمؤسسات الأوروبية: المساءلة عن الأسلحة الكيميائية وتوسيع حظر الأسلحة ليشمل السودان كله، وفرض عقوبات على الميليشيات وشبكات الواجهة، وتوسيع العدالة الدولية إلى ما بعد دارفور، وربط الدبلوماسية الأوروبية بحقوق الإنسان، وعقد جلسة استماع في البرلمان الأوروبي مطلع عام 2027. بالإنجليزية.',
+      },
+      fr: {
+        title:
+          'Paulo Casaca : cinq propositions législatives et politiques aux institutions européennes sur le Soudan',
+        speaker: 'Paulo Casaca · Ancien député européen',
+        location: 'Bruxelles',
+        summary:
+          'En clôture de la conférence, Paulo Casaca présente, au nom des réseaux de plaidoyer de la Coalition, cinq propositions législatives et politiques aux institutions européennes : responsabilité pour les armes chimiques et extension de l’embargo sur les armes à tout le Soudan ; sanctions contre les milices et leurs réseaux de façade ; justice internationale au-delà du Darfour ; diplomatie de l’UE conditionnée aux droits humains ; et une audition au Parlement européen début 2027. En anglais.',
+      },
+    },
+  },
   // A sixth address from the same conference, uploaded later on 10 December 2026: Al-Sadiq Rabih of
   // the Sudanese-Belgian Friendship Organization, speaking in Arabic. Copy is built from the
   // client's caption; the chemical-weapons findings are cited by the speaker and attributed to him.
