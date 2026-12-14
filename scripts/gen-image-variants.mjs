@@ -1,4 +1,5 @@
-// Generates responsive width variants for every image under public/blog/ and public/media/.
+// Generates responsive width variants for every image under public/blog/, public/media/ and
+// public/reports/.
 //
 // WHY: /blog/* is served raw — there is no Astro <Image>, no CDN transform, nothing.
 // Measured on a 375px phone against production: the article cover is a 1200px JPEG
@@ -28,12 +29,13 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), '..');
-// Two roots share one pipeline and one manifest: /blog/* (article covers and galleries)
-// and /media/* (video posters). Both are served raw from public/, so both need variants.
+// Three roots share one pipeline and one manifest: /blog/* (article covers and galleries),
+// /media/* (video posters) and /reports/* (report covers). All are served raw from public/,
+// so all need variants.
 // Manifest keys are site-absolute paths, so src/lib/assets.ts needs no change to read
-// either — but resolveAssetUrl's allow-list DOES have to admit /media/, or every poster
+// any of them — but resolveAssetUrl's allow-list DOES have to admit each root, or every image
 // silently resolves to /og-image.png with no error anywhere.
-const ROOTS = ['blog', 'media'];
+const ROOTS = ['blog', 'media', 'reports'];
 // The manifest is the contract between this script and src/lib/assets.ts. Without it the
 // components would have to GUESS which widths exist, and a guess that is wrong is a 404
 // inside a srcset — which browsers resolve by showing nothing at all. It also carries the
