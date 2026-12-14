@@ -319,6 +319,7 @@ with Ghubaysh marked.
 | 04 Dec | **Brussels** | Press Release | `brussels-conference-human-rights-sudan-december-2026` | `3ac1b20e…` | `DEC` | — |
 | 05 Dec | **Brussels** | News | `brussels-conference-sudan-voices-december-2026` | `650dbcce…` | `DEC` | — |
 | 08 Dec | Geneva | Statement | `condemnation-shelling-civilians-abu-sakin-north-darfur-december-2026` | `c5b4150d…` | `DEC/2` | #218 |
+| 14 Dec | Geneva | News | `reports-library-violations-sudan-december-2026` | `f41c4fdb…` | `DEC/4` | — |
 
 `brussels-conference-human-rights-sudan-…` (4 Dec, **Brussels**): the Conference on Human Rights
 in Sudan, held at the Press Club Brussels Europe. **Verbatim in substance**, light copy-edit only
@@ -349,6 +350,16 @@ written, at the owner's choice. The ten co-signing organisations are listed as p
 client's signed PDF is attached. Geneva at the owner's choice (the PDF names no city). **Not
 independently confirmed** on 10 December. Abu Sakin's exact position is not established, so the
 map cards mark North Darfur rather than a village pin.
+
+`reports-library-violations-…` (14 Dec, Geneva, **News**): announces the new `/reports` page and
+its four documents, and links to the localized page, never straight to a PDF. Written by us from
+the documents; each finding is attributed to the organisation that published it. Only the chemical
+weapons report and the Brussels poster are the Coalition's; the Kanabi report is the Sudanese Rural
+Community's and the Identity study is DVSO's and Canabi Congress's. Owner's choices: a Reports page
+in the main menu, the December print edition of the Identity study only (the July edition is not
+published), and the two graphic documents behind a content warning. **Dateline and date are an
+assumption** (Geneva, the day the documents were received), not asked. Photo cards from the four
+documents' covers on navy.
 
 ---
 

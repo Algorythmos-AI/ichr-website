@@ -1,0 +1,161 @@
+---
+// The /reports document library. The header band and the card idiom follow MediaPage and
+// NewsListPage, so the section reads as part of the same site.
+//
+// One row per document, cover at the start, so a reader can tell at a glance what each
+// file is, who produced it and what it will cost to download BEFORE clicking.
+//
+// GRAPHIC DOCUMENTS sit behind a warning. The gate is a native <details>, not script: it
+// works with JavaScript off, is keyboard- and screen-reader-operable, and mirrors itself
+// under dir="rtl". The PDFs themselves carry X-Robots-Tag: noindex (vercel.json), so a
+// search result cannot land a reader on one without the warning.
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Section from '@/components/Section.astro';
+import { REPORTS } from '@/data/reports';
+import { resolveAssetUrl, srcSetFor, dimensionsFor, absoluteUrl } from '@/lib/assets';
+import { megabytes, showsLanguageNote } from '@/lib/attachments';
+import { useTranslations, type Locale } from '@/i18n';
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const items = REPORTS.map((r) => {
+  const c = r.copy[lang];
+  const facts = [
+    'PDF',
+    `${megabytes(r.bytes, lang)} ${t.reports.megabytes}`,
+    r.pages === 1 ? t.reports.onePage : t.reports.pages.replace('{n}', String(r.pages)),
+    ...(showsLanguageNote(r.docLang, lang) ? [t.article.documentInLanguage[r.docLang]] : []),
+  ].join(' · ');
+  return { r, c, facts, dims: dimensionsFor(r.cover) };
+});
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: t.reports.title,
+  description: t.meta.reports.desc,
+  inLanguage: lang,
+  hasPart: REPORTS.map((r) => ({
+    '@type': 'CreativeWork',
+    name: r.copy[lang].title,
+    author: { '@type': 'Organization', name: r.copy[lang].author },
+    encodingFormat: 'application/pdf',
+    inLanguage: r.docLang,
+    url: absoluteUrl(r.file),
+    image: absoluteUrl(r.cover),
+  })),
+};
+
+const button =
+  'inline-flex items-center gap-2 min-h-[44px] px-5 rounded-full text-sm font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2';
+---
+
+<BaseLayout title={t.meta.reports.title} description={t.meta.reports.desc} lang={lang} jsonLd={jsonLd}>
+  <header class="bg-[#1a4a68] text-white py-16 md:py-20 px-6 text-center">
+    <div class="max-w-3xl mx-auto">
+      <p class="text-sm font-medium text-white/60 uppercase tracking-wider mb-4">{t.reports.eyebrow}</p>
+      <h1 class="text-2xl md:text-[2rem] font-bold mb-3 leading-tight">{t.reports.title}</h1>
+      <p class="text-base md:text-lg text-white/85 leading-relaxed max-w-2xl mx-auto">{t.reports.intro}</p>
+    </div>
+  </header>
+
+  <Section width="wide" spacing="default" bg="subtle">
+    <ul class="space-y-8 max-w-5xl mx-auto" role="list">
+      {
+        items.map(({ r, c, facts, dims }) => (
+          <li id={r.slug} class="scroll-mt-24">
+            <article
+              class="bg-white rounded-xl border border-slate-100 shadow-sm overflow-hidden flex flex-col sm:flex-row"
+              aria-labelledby={`${r.slug}-title`}
+            >
+              <div class="sm:w-56 md:w-64 shrink-0 bg-slate-100 flex items-start justify-center p-5 sm:p-6">
+                <img
+                  src={resolveAssetUrl(r.cover)}
+                  srcset={srcSetFor(r.cover)}
+                  sizes="(min-width: 768px) 13rem, (min-width: 640px) 11rem, 60vw"
+                  width={dims?.width}
+                  height={dims?.height}
+                  alt={t.reports.coverAlt.replace('{title}', c.title)}
+                  loading="lazy"
+                  decoding="async"
+                  class="w-3/5 sm:w-full h-auto rounded shadow-md ring-1 ring-slate-200"
+                />
+              </div>
+
+              <div class="flex-1 p-6 md:p-8 flex flex-col">
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#1a4a68] mb-2">
+                  {c.kind} · <span class="normal-case tracking-normal font-medium text-slate-500">{c.coverage}</span>
+                </p>
+                <h2 id={`${r.slug}-title`} class="text-lg md:text-xl font-bold text-slate-900 leading-snug">
+                  {c.title}
+                </h2>
+                {c.subtitle && <p class="mt-1 text-sm text-slate-600 italic">{c.subtitle}</p>}
+                <p class="mt-2 text-sm text-slate-600">
+                  {t.reports.by} <span class="font-semibold text-slate-800">{c.author}</span>
+                </p>
+
+                <p class="mt-4 text-[0.95rem] text-slate-700 leading-relaxed">{c.summary}</p>
+                {c.note && <p class="mt-3 text-sm text-slate-500 leading-relaxed">{c.note}</p>}
+
+                <div class="mt-6 pt-5 border-t border-slate-100">
+                  {r.graphic ? (
+                    <div class="rounded-lg border border-red-200 bg-red-50 p-4" role="note">
+                      <p class="flex items-center gap-2 text-sm font-bold text-red-800">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path d="M12 2 1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z" />
+                        </svg>
+                        {t.reports.warningTitle}
+                      </p>
+                      <p class="mt-1 text-sm text-red-900 leading-relaxed">{c.warning}</p>
+                      <details class="mt-3 group">
+                        <summary
+                          class={`${button} cursor-pointer list-none border border-red-300 text-red-800 bg-white hover:border-red-500 focus-visible:ring-red-700 [&::-webkit-details-marker]:hidden`}
+                        >
+                          {t.reports.warningOpen}
+                        </summary>
+                        <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+                          <a
+                            href={r.file}
+                            hreflang={r.docLang}
+                            type="application/pdf"
+                            target="_blank"
+                            rel="noopener"
+                            class={`${button} bg-[#1a4a68] text-white hover:bg-[#143a52] focus-visible:ring-[#1a4a68]`}
+                          >
+                            {t.reports.warningConfirm}
+                          </a>
+                          <span class="text-sm text-slate-500">{facts}</span>
+                        </div>
+                      </details>
+                    </div>
+                  ) : (
+                    <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                      <a
+                        href={r.file}
+                        hreflang={r.docLang}
+                        type="application/pdf"
+                        target="_blank"
+                        rel="noopener"
+                        class={`${button} bg-[#1a4a68] text-white hover:bg-[#143a52] focus-visible:ring-[#1a4a68]`}
+                      >
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0-4-4m4 4 4-4M5 20h14" />
+                        </svg>
+                        {t.reports.download}
+                      </a>
+                      <span class="text-sm text-slate-500">{facts}</span>
+                    </div>
+                  )}
+                </div>
+              </div>
+            </article>
+          </li>
+        ))
+      }
+    </ul>
+  </Section>
+</BaseLayout>
