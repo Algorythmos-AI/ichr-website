@@ -19,7 +19,10 @@ tip=$(git rev-parse origin/integration)
 runs=$(gh api "repos/$REPO/commits/$tip/check-runs?per_page=100" \
   --jq '.check_runs[] | [.name, .status, (.conclusion // "")] | @tsv')
 [ -n "$runs" ] || fail "no checks have run on integration's tip ${tip:0:7}"
-if printf '%s\n' "$runs" | awk -F'\t' '$2 != "completed"' | grep -q .; then
+# Each check captures its whole input before testing it: under pipefail, `cmd | grep -q`
+# fails with SIGPIPE (141) whenever grep exits early on a match before cmd finishes writing.
+pending=$(printf '%s\n' "$runs" | awk -F'\t' '$2 != "completed"')
+if [ -n "$pending" ]; then
   fail "checks are still running on integration's tip ${tip:0:7}"
 fi
 bad=$(printf '%s\n' "$runs" | awk -F'\t' '$3 != "success" && $3 != "neutral" && $3 != "skipped" {print $1 " (" $3 ")"}')
@@ -27,7 +30,8 @@ bad=$(printf '%s\n' "$runs" | awk -F'\t' '$3 != "success" && $3 != "neutral" && 
 ok "every check passed on integration's tip ${tip:0:7}"
 
 version=$(git show "origin/integration:package.json" | jq -r .version)
-git show origin/integration:CHANGELOG.md | grep -q "^## \[$version\]" \
+changelog=$(git show origin/integration:CHANGELOG.md)
+grep -q "^## \[$version\]" <<<"$changelog" \
   || fail "CHANGELOG.md on integration has no '## [$version]' section"
 ok "CHANGELOG.md has a section for $version"
 if git rev-parse -q --verify "refs/tags/v$version" >/dev/null; then
