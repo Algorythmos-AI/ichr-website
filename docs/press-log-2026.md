@@ -319,7 +319,7 @@ with Ghubaysh marked.
 | 04 Dec | **Brussels** | Press Release | `brussels-conference-human-rights-sudan-december-2026` | `3ac1b20e…` | `DEC` | — |
 | 05 Dec | **Brussels** | News | `brussels-conference-sudan-voices-december-2026` | `650dbcce…` | `DEC` | — |
 | 08 Dec | Geneva | Statement | `condemnation-shelling-civilians-abu-sakin-north-darfur-december-2026` | `c5b4150d…` | `DEC/2` | #218 |
-| 14 Dec | Geneva | News | `reports-library-violations-sudan-december-2026` | `f41c4fdb…` | `DEC/4` | — |
+| 14 Dec | Geneva | News | `reports-library-violations-sudan-december-2026` | `f41c4fdb…` | `DEC/4` | #234 |
 
 `brussels-conference-human-rights-sudan-…` (4 Dec, **Brussels**): the Conference on Human Rights
 in Sudan, held at the Press Club Brussels Europe. **Verbatim in substance**, light copy-edit only
