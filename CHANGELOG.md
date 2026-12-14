@@ -7,6 +7,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- `scripts/release/preflight.sh` no longer reports a missing CHANGELOG section that is present,
+  and can no longer pass while integration's checks are still running. Both tests piped into
+  `grep -q`, which under `pipefail` fails with SIGPIPE when grep exits before its input ends.
+
 ## [1.0.63] — 2026-12-14
 
 ### Added
