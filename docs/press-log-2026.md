@@ -319,6 +319,7 @@ with Ghubaysh marked.
 | 04 Dec | **Brussels** | Press Release | `brussels-conference-human-rights-sudan-december-2026` | `3ac1b20e…` | `DEC` | — |
 | 05 Dec | **Brussels** | News | `brussels-conference-sudan-voices-december-2026` | `650dbcce…` | `DEC` | — |
 | 08 Dec | Geneva | Statement | `condemnation-shelling-civilians-abu-sakin-north-darfur-december-2026` | `c5b4150d…` | `DEC/2` | #218 |
+| 12 Dec | Geneva | Statement | `condemnation-drone-strike-civilians-reheid-al-birdi-south-darfur-december-2026` | `27a0a5a6…` | `DEC/5` | — |
 | 14 Dec | Geneva | News | `reports-library-violations-sudan-december-2026` | `f41c4fdb…` | `DEC/4` | #234 |
 
 `brussels-conference-human-rights-sudan-…` (4 Dec, **Brussels**): the Conference on Human Rights
@@ -350,6 +351,17 @@ written, at the owner's choice. The ten co-signing organisations are listed as p
 client's signed PDF is attached. Geneva at the owner's choice (the PDF names no city). **Not
 independently confirmed** on 10 December. Abu Sakin's exact position is not established, so the
 map cards mark North Darfur rather than a village pin.
+
+`condemnation-drone-strike-civilians-reheid-al-birdi-…` (12 Dec, Geneva): condemnation of the
+drone strike on residential neighbourhoods of Reheid Al-Birdi, South Darfur, on the evening of 11
+December (ten civilians killed, six injured), attributed by the client to the SAF. **Verbatim in
+substance**, direct attribution kept at the owner's choice; the title's "Shelling" became "Drone
+Strike" to match the text. Outside reporting on 14 December differs: Assayha gives the same toll;
+Darfur24 reports four killed, among them a local RSF deputy commander, and the army's
+responsibility as local sources' belief. Geneva at the owner's choice (the text names no city).
+House hashtags instead of the client's (#BrusselsConference, #Kordofan). Photo cards from the
+client's photograph of the locality headquarters sign; the Ministry of Health photograph is not
+used.
 
 `reports-library-violations-…` (14 Dec, Geneva, **News**): announces the new `/reports` page and
 its four documents, and links to the localized page, never straight to a PDF. Written by us from
