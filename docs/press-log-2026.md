@@ -361,7 +361,8 @@ Darfur24 reports four killed, among them a local RSF deputy commander, and the a
 responsibility as local sources' belief. Geneva at the owner's choice (the text names no city).
 House hashtags instead of the client's (#BrusselsConference, #Kordofan). Photo cards from the
 client's photograph of the locality headquarters sign; the Ministry of Health photograph is not
-used.
+used. Covers shipped in 1.0.64; seeded as draft and published on 15 December, after the release
+was live.
 
 `reports-library-violations-…` (14 Dec, Geneva, **News**): announces the new `/reports` page and
 its four documents, and links to the localized page, never straight to a PDF. Written by us from
