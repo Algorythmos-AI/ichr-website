@@ -14,6 +14,10 @@
         },
         { "key": "Reporting-Endpoints", "value": "csp=\"/api/csp-report\"" }
       ]
+    },
+    {
+      "source": "/reports/(kanabi-wad-madani-crimes-against-civilians|brussels-conference-violations-poster)/(.*)\\.pdf",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
     }
   ]
 }

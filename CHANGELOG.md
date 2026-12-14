@@ -7,6 +7,21 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.63] — 2026-12-14
+
+### Added
+
+- A Reports page (`/reports`, `/ar/reports`, `/fr/reports`) in the main menu and footer: a library
+  of downloadable documents, each credited to the organisation that produced it, with cover, page
+  count and file size. It opens with four documents on violations against civilians in Sudan. The
+  two graphic ones sit behind a content warning that works without JavaScript, and their PDFs are
+  served with `X-Robots-Tag: noindex`. `src/lib/reports.test.ts` checks the registry.
+- Covers for the news item announcing the page. The article is seeded after this release is live.
+
+### Changed
+
+- Desktop navigation spacing tightened so seven menu items fit in French at 1024 px.
+
 ## [1.0.62] — 2026-12-12
 
 ### Added

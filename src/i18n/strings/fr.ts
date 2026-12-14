@@ -36,6 +36,10 @@ export const fr: Dict = {
       title: 'Vidéos — Médias de l’ICHRO',
       desc: 'Discours, panels et images de terrain de la Coalition internationale des organisations de défense des droits de l’homme.',
     },
+    reports: {
+      title: 'Rapports et documents — ICHRO',
+      desc: "Rapports, études et documents sur les violations des droits de l'homme au Soudan, publiés par la Coalition internationale des organisations de défense des droits de l'homme et ses partenaires.",
+    },
     notFound: { title: 'Page introuvable — ICHRO' },
   },
 
@@ -53,6 +57,7 @@ export const fr: Dict = {
     locations: 'Implantations',
     news: 'Actualités',
     media: 'Médias',
+    reports: 'Rapports',
     contact: 'Contact',
     support: 'Nous soutenir',
   },
@@ -286,6 +291,22 @@ export const fr: Dict = {
   },
 
   // Display labels for the DB-stored canonical English categories.
+  reports: {
+    eyebrow: 'Publications',
+    title: 'Rapports et documents',
+    intro:
+      "Rapports, études et éléments de preuve de la Coalition et de ses organisations membres et partenaires. Chaque document est attribué à l'organisation qui l'a produit.",
+    by: 'Par',
+    pages: '{n} pages', // {n}
+    onePage: '1 page',
+    coverAlt: 'Couverture : {title}', // {title}
+    download: 'Télécharger le PDF',
+    megabytes: 'Mo',
+    warningTitle: 'Avertissement sur le contenu',
+    warningOpen: 'Afficher le téléchargement',
+    warningConfirm: 'Je comprends — ouvrir le document',
+  },
+
   media: {
     eyebrow: 'Médias',
     title: 'Vidéos',

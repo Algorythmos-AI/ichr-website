@@ -35,6 +35,10 @@ export const ar: Dict = {
       title: 'مقاطع الفيديو — وسائط التحالف الدولي لمنظمات حقوق الإنسان',
       desc: 'كلمات وندوات ولقطات ميدانية من التحالف الدولي لمنظمات حقوق الإنسان.',
     },
+    reports: {
+      title: 'التقارير والوثائق — ICHRO',
+      desc: 'تقارير ودراسات ووثائق عن انتهاكات حقوق الإنسان في السودان صادرة عن التحالف الدولي لمنظمات حقوق الإنسان وشركائه.',
+    },
     notFound: { title: 'الصفحة غير موجودة — ICHRO' },
   },
 
@@ -52,6 +56,7 @@ export const ar: Dict = {
     locations: 'المواقع',
     news: 'الأخبار',
     media: 'الوسائط',
+    reports: 'التقارير',
     contact: 'تواصل معنا',
     support: 'ادعمنا',
   },
@@ -266,6 +271,22 @@ export const ar: Dict = {
   },
 
   // Display labels for the DB-stored canonical English categories.
+  reports: {
+    eyebrow: 'منشورات',
+    title: 'التقارير والوثائق',
+    intro:
+      'تقارير ودراسات ومواد إثبات صادرة عن التحالف والمنظمات الأعضاء والشريكة. ويُنسب كل مستند إلى المنظمة التي أعدّته.',
+    by: 'إعداد:',
+    pages: '{n} صفحة', // {n}
+    onePage: 'صفحة واحدة',
+    coverAlt: 'غلاف: {title}', // {title}
+    download: 'تنزيل ملف PDF',
+    megabytes: 'ميغابايت',
+    warningTitle: 'تحذير بشأن المحتوى',
+    warningOpen: 'إظهار رابط التنزيل',
+    warningConfirm: 'أفهم ذلك — افتح المستند',
+  },
+
   media: {
     eyebrow: 'الوسائط',
     title: 'مقاطع الفيديو',

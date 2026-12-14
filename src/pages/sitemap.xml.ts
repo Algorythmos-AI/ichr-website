@@ -15,6 +15,7 @@ const STATIC_PATHS = [
   '/locations',
   '/news',
   '/media',
+  '/reports',
   '/contact',
   '/donate',
   '/volunteer',

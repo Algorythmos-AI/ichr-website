@@ -1029,6 +1029,33 @@
       800
     ]
   },
+  "/blog/reports-library-violations-sudan-december-2026/cover-ar.jpg": {
+    "w": 1600,
+    "h": 1600,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "/blog/reports-library-violations-sudan-december-2026/cover-fr.jpg": {
+    "w": 1600,
+    "h": 1600,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "/blog/reports-library-violations-sudan-december-2026/cover.jpg": {
+    "w": 1600,
+    "h": 1600,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
   "/blog/statement-ahmed-haroun-reappearance-islamic-movement-november-2026/cover-ar.jpg": {
     "w": 1600,
     "h": 1600,
@@ -1556,6 +1583,38 @@
     "h": 1296,
     "widths": [
       400
+    ]
+  },
+  "/reports/brussels-conference-violations-poster/cover.jpg": {
+    "w": 900,
+    "h": 1121,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "/reports/chemical-weapons-chlorine-sudan/cover.jpg": {
+    "w": 846,
+    "h": 1200,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "/reports/identity-color-based-violence-sudan/cover.jpg": {
+    "w": 846,
+    "h": 1200,
+    "widths": [
+      400,
+      800
+    ]
+  },
+  "/reports/kanabi-wad-madani-crimes-against-civilians/cover.jpg": {
+    "w": 849,
+    "h": 1200,
+    "widths": [
+      400,
+      800
     ]
   }
 }

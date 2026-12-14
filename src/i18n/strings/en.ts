@@ -37,6 +37,10 @@ export const en = {
       title: 'Videos — ICHRO Media',
       desc: 'Speeches, panels and field footage from the International Coalition of Human Rights Organizations.',
     },
+    reports: {
+      title: 'Reports & documents — ICHRO',
+      desc: 'Reports, studies and documents on human rights violations in Sudan from the International Coalition of Human Rights Organizations and its partners.',
+    },
     notFound: { title: 'Page not found — ICHRO' },
   },
 
@@ -54,6 +58,7 @@ export const en = {
     locations: 'Locations',
     news: 'News',
     media: 'Media',
+    reports: 'Reports',
     contact: 'Contact',
     support: 'Support Us',
   },
@@ -277,6 +282,22 @@ export const en = {
     prev: 'Previous',
     next: 'Next',
     pageOf: 'Page {page} of {total}', // {page}, {total}
+  },
+
+  reports: {
+    eyebrow: 'Publications',
+    title: 'Reports & documents',
+    intro:
+      'Reports, studies and evidence material from the Coalition and its member and partner organisations. Each document is credited to the organisation that produced it.',
+    by: 'By',
+    pages: '{n} pages', // {n}
+    onePage: '1 page',
+    coverAlt: 'Cover: {title}', // {title}
+    download: 'Download PDF',
+    megabytes: 'MB',
+    warningTitle: 'Content warning',
+    warningOpen: 'Show the download',
+    warningConfirm: 'I understand — open the document',
   },
 
   media: {
