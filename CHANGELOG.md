@@ -7,6 +7,15 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.66] — 2026-12-15
+
+### Added
+
+- H.E. Ahmed Tidiane Souaré's recorded address to the Brussels Conference on `/media`, in English,
+  Arabic and French: the former Prime Minister of Guinea on chemical weapons in Sudan and extending
+  the Darfur arms embargo to the whole country (16:03). Two entries, one for the English-subtitled
+  version and one for the Arabic-subtitled version. Both link to the conference press release.
+
 ## [1.0.65] — 2026-12-15
 
 ### Added

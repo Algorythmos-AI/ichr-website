@@ -88,6 +88,75 @@ export interface Video {
 // responsive variants and manifest entries are all still here and still test-validated, so
 // re-listing a video is exactly one deleted line.
 const VIDEOS: Video[] = [
+  // H.E. Ahmed Tidiane Souaré, former Prime Minister of the Republic of Guinea: a recorded address
+  // to the same conference, uploaded 15 December 2026 in two versions, one with English and one
+  // with Arabic subtitles (same footage, 963 s each). Copy is built from the client's caption and
+  // the on-screen card. No dateline: the address was recorded away from the venue.
+  {
+    slug: 'brussels-conference-ahmed-tidiane-souare',
+    youtubeId: 'W2mL_pg_uak',
+    uploadDate: '2026-12-15',
+    eventDate: '2026-12-04',
+    durationSeconds: 963,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-ahmed-tidiane-souare/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title:
+          'Ahmed Tidiane Souaré: Chemical Weapons in Sudan and Extending the Arms Embargo to Protect Civilians',
+        speaker: 'H.E. Ahmed Tidiane Souaré · Former Prime Minister of the Republic of Guinea',
+        summary:
+          'Ahead of the expiry of the UN Security Council resolution, Ahmed Tidiane Souaré calls on States to enforce accountability for the use of chemical weapons in Sudan’s war and to extend the Darfur arms embargo to the whole of Sudan, explicitly covering dual-use chemical precursors, with monitoring, end-user verification and investigation of international supply networks. With English subtitles.',
+      },
+      ar: {
+        title: 'أحمد تيجان سواري: الأسلحة الكيميائية في السودان وتوسيع حظر الأسلحة لحماية المدنيين',
+        speaker: 'معالي السيد أحمد تيجان سواري · رئيس وزراء جمهورية غينيا الأسبق',
+        summary:
+          'قبل انتهاء أجل قرار مجلس الأمن الدولي، يدعو أحمد تيجان سواري الدول إلى المساءلة عن استخدام الأسلحة الكيميائية في حرب السودان، وإلى تمديد حظر الأسلحة المفروض على دارفور ليشمل كامل أراضي السودان، مع شمول السلائف الكيميائية ذات الاستخدام المزدوج صراحةً، والرقابة والتحقق من المستخدم النهائي، والتحقيق في شبكات الإمداد الدولية. مترجم إلى الإنجليزية.',
+      },
+      fr: {
+        title:
+          'Ahmed Tidiane Souaré : les armes chimiques au Soudan et l’extension de l’embargo sur les armes pour protéger les civils',
+        speaker: 'S.E. Ahmed Tidiane Souaré · Ancien Premier ministre de la République de Guinée',
+        summary:
+          'À l’approche de l’expiration de la résolution du Conseil de sécurité de l’ONU, Ahmed Tidiane Souaré appelle les États à établir les responsabilités pour l’usage d’armes chimiques dans la guerre au Soudan et à étendre l’embargo sur les armes du Darfour à tout le Soudan, en couvrant explicitement les précurseurs chimiques à double usage, avec contrôle, vérification de l’utilisateur final et enquêtes sur les réseaux d’approvisionnement internationaux. Sous-titré en anglais.',
+      },
+    },
+  },
+  {
+    slug: 'brussels-conference-ahmed-tidiane-souare-arabic',
+    youtubeId: 'kuyVtl6sn6s',
+    uploadDate: '2026-12-15',
+    eventDate: '2026-12-04',
+    durationSeconds: 963,
+    playlist: 'brussels-conference-2026',
+    poster: '/media/brussels-conference-ahmed-tidiane-souare-arabic/poster.jpg',
+    relatedPostSlug: 'brussels-conference-human-rights-sudan-december-2026',
+    i18n: {
+      en: {
+        title:
+          'Ahmed Tidiane Souaré: Chemical Weapons in Sudan and Extending the Arms Embargo (Arabic subtitles)',
+        speaker: 'H.E. Ahmed Tidiane Souaré · Former Prime Minister of the Republic of Guinea',
+        summary:
+          'The same address with Arabic subtitles: Ahmed Tidiane Souaré calls on States to enforce accountability for chemical weapons in Sudan’s war and to extend the Darfur arms embargo to the whole of Sudan, explicitly covering dual-use chemical precursors, with monitoring, end-user verification and investigation of international supply networks.',
+      },
+      ar: {
+        title:
+          'أحمد تيجان سواري: الأسلحة الكيميائية في السودان وتوسيع حظر الأسلحة لحماية المدنيين (مترجم إلى العربية)',
+        speaker: 'معالي السيد أحمد تيجان سواري · رئيس وزراء جمهورية غينيا الأسبق',
+        summary:
+          'الكلمة نفسها مترجمةً إلى العربية: يدعو أحمد تيجان سواري الدول إلى المساءلة عن استخدام الأسلحة الكيميائية في حرب السودان، وإلى تمديد حظر الأسلحة المفروض على دارفور ليشمل كامل أراضي السودان، مع شمول السلائف الكيميائية ذات الاستخدام المزدوج صراحةً، والرقابة والتحقق من المستخدم النهائي، والتحقيق في شبكات الإمداد الدولية.',
+      },
+      fr: {
+        title:
+          'Ahmed Tidiane Souaré : les armes chimiques au Soudan et l’extension de l’embargo sur les armes (sous-titres arabes)',
+        speaker: 'S.E. Ahmed Tidiane Souaré · Ancien Premier ministre de la République de Guinée',
+        summary:
+          'La même intervention sous-titrée en arabe : Ahmed Tidiane Souaré appelle les États à établir les responsabilités pour l’usage d’armes chimiques dans la guerre au Soudan et à étendre l’embargo sur les armes du Darfour à tout le Soudan, en couvrant explicitement les précurseurs chimiques à double usage, avec contrôle, vérification de l’utilisateur final et enquêtes sur les réseaux d’approvisionnement internationaux.',
+      },
+    },
+  },
   // Paulo Casaca's closing address to the same conference, uploaded 11 December 2026: five
   // legislative and policy proposals for the European institutions, presented on behalf of the
   // Coalition's advocacy networks. Spoken in English (checked against YouTube's captions). Copy is
