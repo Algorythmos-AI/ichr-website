@@ -1460,6 +1460,24 @@
       800
     ]
   },
+  "/media/brussels-conference-ahmed-tidiane-souare/poster.jpg": {
+    "w": 1280,
+    "h": 720,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
+  "/media/brussels-conference-ahmed-tidiane-souare-arabic/poster.jpg": {
+    "w": 1280,
+    "h": 720,
+    "widths": [
+      400,
+      800,
+      1200
+    ]
+  },
   "/media/brussels-conference-al-sadiq-rabih-address/poster.jpg": {
     "w": 640,
     "h": 360,
