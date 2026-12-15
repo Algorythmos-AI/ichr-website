@@ -388,6 +388,16 @@ frame of the client's video of an excavator demolishing a house, natural colour;
 news images and the photograph of an injured child are not used. Covers shipped in 1.0.65; seeded as
 draft and published on 15 December, after the release was live.
 
+**Video, no article.** H.E. Ahmed Tidiane Souaré, former Prime Minister of the Republic of Guinea:
+his recorded address to the 4 December Brussels Conference, on chemical weapons in Sudan and
+extending the Darfur arms embargo to the whole country. Uploaded to YouTube on 15 December in two
+versions of the same footage, English-subtitled (`W2mL_pg_uak`) and Arabic-subtitled
+(`kuyVtl6sn6s`), both added to the Brussels Conference playlist. On `/media` as
+`brussels-conference-ahmed-tidiane-souare` and `…-souare-arabic`, both linked to the conference
+press release. Copy built from the client's caption and the on-screen card; it says "with
+English/Arabic subtitles" because the spoken language was not checked. No dateline: the address was
+recorded away from the venue. Shipped in 1.0.66 (#243), live on 15 December.
+
 ---
 
 ## Attached documents
