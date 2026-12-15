@@ -321,6 +321,7 @@ with Ghubaysh marked.
 | 08 Dec | Geneva | Statement | `condemnation-shelling-civilians-abu-sakin-north-darfur-december-2026` | `c5b4150d…` | `DEC/2` | #218 |
 | 12 Dec | Geneva | Statement | `condemnation-drone-strike-civilians-reheid-al-birdi-south-darfur-december-2026` | `27a0a5a6…` | `DEC/5` | #237 |
 | 14 Dec | Geneva | News | `reports-library-violations-sudan-december-2026` | `f41c4fdb…` | `DEC/4` | #234 |
+| 14 Dec | Geneva | Statement | `condemnation-mass-expulsion-mahamid-arab-tribe-niger-december-2026` | `2110a10f…` | `DEC/6` | — |
 
 `brussels-conference-human-rights-sudan-…` (4 Dec, **Brussels**): the Conference on Human Rights
 in Sudan, held at the Press Club Brussels Europe. **Verbatim in substance**, light copy-edit only
@@ -361,7 +362,8 @@ Darfur24 reports four killed, among them a local RSF deputy commander, and the a
 responsibility as local sources' belief. Geneva at the owner's choice (the text names no city).
 House hashtags instead of the client's (#BrusselsConference, #Kordofan). Photo cards from the
 client's photograph of the locality headquarters sign; the Ministry of Health photograph is not
-used.
+used. Covers shipped in 1.0.64; seeded as draft and published on 14 December, after the release
+was live.
 
 `reports-library-violations-…` (14 Dec, Geneva, **News**): announces the new `/reports` page and
 its four documents, and links to the localized page, never straight to a PDF. Written by us from
@@ -372,6 +374,18 @@ in the main menu, the December print edition of the Identity study only (the Jul
 published), and the two graphic documents behind a content warning. **Dateline and date are an
 assumption** (Geneva, the day the documents were received), not asked. Photo cards from the four
 documents' covers on navy.
+
+`condemnation-mass-expulsion-mahamid-arab-tribe-niger-…` (14 Dec, Geneva): condemnation of the
+Nigerien authorities' orders expelling members of the Mahamid Arab tribe. **Verbatim in
+substance**; the content follows the client's A4 edition, at the owner's choice: the addressee
+list, the statement, and the annex of ten published media sources with links and the client's
+"not independently verified" note. The deaths in N'Guigmi are attributed to the Union of Arab
+Tribes of Eastern Niger (statement of 12 December, not found online). The Interior Ministry radio
+message (No. 812, 16/04/2026) is in the gallery with the client's caption, at the owner's choice,
+although its authenticity is not established. Outside reporting supports the context (the African
+Commission's urgent appeal in November; a 31 December deadline to leave). Photo cards from a
+frame of the client's video of an excavator demolishing a house, natural colour; the watermarked
+news images and the photograph of an injured child are not used.
 
 ---
 

@@ -7,6 +7,14 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.65] — 2026-12-15
+
+### Added
+
+- Covers and the gallery image for the statement condemning mass expulsion orders and the
+  targeting of the Mahamid Arab tribe in Niger (EN/AR/FR). The article is seeded after this
+  release is live.
+
 ## [1.0.64] — 2026-12-14
 
 ### Added
